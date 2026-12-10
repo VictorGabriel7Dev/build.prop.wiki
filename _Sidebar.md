@@ -4,5 +4,4 @@
 - [[CONTRIBUTING]]
 - [[CODE_OF_CONDUCT]]
 - [[SECURITY]]
-- [[CHANGELOG]]
 - [[Languages]]

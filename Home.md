@@ -14,7 +14,6 @@
 - [[Contributing|CONTRIBUTING]]
 - [[Contributor Covenant Code of Conduct|CODE_OF_CONDUCT]]
 - [[Security Policy|SECURITY]]
-- [[Changelog|CHANGELOG]]
 
 All languages: [[Languages]]
 
