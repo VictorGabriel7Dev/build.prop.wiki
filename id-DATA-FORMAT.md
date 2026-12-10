@@ -39,7 +39,7 @@ Setiap `<codename>/<codename>[_<channel>]_<incremental>.prop` adalah `build.prop
 
 - `key=value`, satu properti per baris.
 - Baris yang diawali dengan `#` adalah komentar (hanya banner header).
-- Properti **digabungkan dari setiap partisi**: system, system_ext, product, vendor, odm dan image `_dlkm`. Perangkat nyata menyusun `build.prop` dari semua ini; korpus mereproduksi tampilan tergabung tersebut.
+- Properti **digabungkan dari setiap partisi**: system, system_ext, product, vendor, odm dan image `_dlkm`. Perangkat nyata menyusun `build.prop` dari semua ini. Korpus mereproduksi tampilan tergabung tersebut.
 - Hash verified-boot disertakan sebagai **`ro.boot.vbmeta.digest`** (SHA-256 heksadesimal huruf kecil dari `vbmeta` perangkat), bersama dengan properti.
 - Jumlahnya biasanya ~300-390 properti per build.
 
@@ -47,7 +47,7 @@ Channel dikodekan dalam nama file: tanpa infix = stable, `_beta_` = beta, `_cana
 
 ## `index.json`
 
-Manifes yang dapat dibaca mesin di root repositori. `devices` tingkat atas adalah daftar codename yang terurut; setiap codename memetakan channel ke metadata build terbaru:
+Manifes yang dapat dibaca mesin di root repositori. `devices` tingkat atas adalah daftar codename yang terurut. Setiap codename memetakan channel ke metadata build terbaru:
 
 | Field | Arti |
 |---|---|
@@ -61,7 +61,7 @@ Manifes yang dapat dibaca mesin di root repositori. `devices` tingkat atas adala
 | `vbmeta_digest` | `ro.boot.vbmeta.digest` untuk build ini. |
 | `file` | Path relatif-repo ke `.prop`. Gunakan ini untuk menemukan file. |
 
-Nama field yang ada stabil; field baru mungkin ditambahkan, tidak ada yang diganti namanya.
+Nama field yang ada stabil. Field baru mungkin ditambahkan, tidak ada yang diganti namanya.
 
 ## Rilis
 
@@ -69,7 +69,7 @@ Setiap gelombang data adalah rilis dengan tag `build-YYYYMMDD`, dengan setiap `.
 
 ## Sumber kebenaran
 
-Semuanya diekstrak dari image factory dan OTA resmi Google ([Google Android Images](https://developers.google.com/android/images), [halaman Beta OTA](https://developer.android.com/about/versions/17/download-ota)). Tidak ada yang ditulis tangan; lihat [FILE-STRUCTURE](id-FILE-STRUCTURE) untuk cara penataannya dan [AI-AGENTS](id-AI-AGENTS) untuk kontrak konsumsinya.
+Semuanya diekstrak dari image factory dan OTA resmi Google ([Google Android Images](https://developers.google.com/android/images), [halaman Beta OTA](https://developer.android.com/about/versions/17/download-ota)). Tidak ada yang ditulis tangan. Lihat [FILE-STRUCTURE](id-FILE-STRUCTURE) untuk cara penataannya dan [AI-AGENTS](id-AI-AGENTS) untuk kontrak konsumsinya.
 
 <!-- doc-footer -->
 
