@@ -1,0 +1,78 @@
+**Languages:** [English](DATA-FORMAT) | [العربية](ar-DATA-FORMAT) | [Čeština](cs-DATA-FORMAT) | [Deutsch](de-DATA-FORMAT) | [Español](es-DATA-FORMAT) | [فارسی](fa-DATA-FORMAT) | [Français](fr-DATA-FORMAT) | [हिन्दी](hi-DATA-FORMAT) | Bahasa Indonesia | [Italiano](it-DATA-FORMAT) | [日本語](ja-DATA-FORMAT) | [한국어](ko-DATA-FORMAT) | [Nederlands](nl-DATA-FORMAT) | [Polski](pl-DATA-FORMAT) | [Português](pt-DATA-FORMAT) | [Русский](ru-DATA-FORMAT) | [Svenska](sv-DATA-FORMAT) | [ไทย](th-DATA-FORMAT) | [Türkçe](tr-DATA-FORMAT) | [Українська](uk-DATA-FORMAT) | [Tiếng Việt](vi-DATA-FORMAT) | [中文](zh-DATA-FORMAT)
+
+---
+
+<!--
+  ======================================================================
+   PIXEL PROP BUILDER  ::  browsable, auto-updated archive of real Pixel build.prop data
+   Straight from Google's official factory and OTA images - full, all partitions, with vbmeta.digest.
+
+   Copyright (C) 2026  VictorGabriel7Dev
+   SPDX-License-Identifier: GPL-3.0-or-later
+
+   Free software under the GNU GPL v3 or later. Copyleft: distribute a modified
+   version and you MUST offer its source under the same terms.
+
+   Site      : https://victorgabriel.dev
+   Source    : https://github.com/VictorGabriel7Dev/build.prop
+   GitHub    : @VictorGabriel7Dev https://github.com/VictorGabriel7Dev
+   Telegram  : @VictorGabriel_Dev https://t.me/VictorGabriel_Dev
+   Discord   : @VictorGabriel.dev https://discord.com/users/1481407654458036265
+   LinkedIn  : in/victorgabriel-dev https://www.linkedin.com/in/victorgabriel-dev
+   Instagram : @VictorGabriel_Dev https://www.instagram.com/VictorGabriel_Dev
+   WhatsApp  : @VictorGabriel_Dev https://wa.me/@VictorGabriel_Dev
+   E-mail    : contato@victorgabriel.dev
+  ======================================================================
+-->
+
+> **Languages:** [English](id-DATA-FORMAT) · [العربية](id-DATA-FORMAT) · [Čeština](id-DATA-FORMAT) · [Deutsch](id-DATA-FORMAT) · [Español](id-DATA-FORMAT) · [فارسی](id-DATA-FORMAT) · [Français](id-DATA-FORMAT) · [हिन्दी](id-DATA-FORMAT) · Bahasa Indonesia · [Italiano](id-DATA-FORMAT) · [日本語](id-DATA-FORMAT) · [한국어](id-DATA-FORMAT) · [Nederlands](id-DATA-FORMAT) · [Polski](id-DATA-FORMAT) · [Português](id-DATA-FORMAT) · [Русский](id-DATA-FORMAT) · [Svenska](id-DATA-FORMAT) · [ไทย](id-DATA-FORMAT) · [Türkçe](id-DATA-FORMAT) · [Українська](id-DATA-FORMAT) · [Tiếng Việt](id-DATA-FORMAT) · [中文](id-DATA-FORMAT)
+
+---
+
+# Format data
+
+Arti setiap bagian dari korpus.
+
+## File `.prop`
+
+Setiap `<codename>/<codename>[_<channel>]_<incremental>.prop` adalah `build.prop` **lengkap** untuk satu perangkat dan build yang persis, dalam format properti Android standar:
+
+- `key=value`, satu properti per baris.
+- Baris yang diawali dengan `#` adalah komentar (hanya banner header).
+- Properti **digabungkan dari setiap partisi**: system, system_ext, product, vendor, odm dan image `_dlkm`. Perangkat nyata menyusun `build.prop` dari semua ini; korpus mereproduksi tampilan tergabung tersebut.
+- Hash verified-boot disertakan sebagai **`ro.boot.vbmeta.digest`** (SHA-256 heksadesimal huruf kecil dari `vbmeta` perangkat), bersama dengan properti.
+- Jumlahnya biasanya ~300-390 properti per build.
+
+Channel dikodekan dalam nama file: tanpa infix = stable, `_beta_` = beta, `_canary_` = canary. `<incremental>` adalah nomor build incremental dari Google.
+
+## `index.json`
+
+Manifes yang dapat dibaca mesin di root repositori. `devices` tingkat atas adalah daftar codename yang terurut; setiap codename memetakan channel ke metadata build terbaru:
+
+| Field | Arti |
+|---|---|
+| `model` | Nama pemasaran (mis. `Pixel 8a`). |
+| `soc` | System-on-chip. |
+| `first_api_level` | `ro.product.first_api_level` (API saat perangkat diluncurkan). |
+| `security_patch` | `ro.build.version.security_patch`. |
+| `android` | Versi Android. |
+| `build` | Build ID (mis. `BP31.250610.004`). |
+| `incremental` | Nomor build incremental. |
+| `vbmeta_digest` | `ro.boot.vbmeta.digest` untuk build ini. |
+| `file` | Path relatif-repo ke `.prop`. Gunakan ini untuk menemukan file. |
+
+Nama field yang ada stabil; field baru mungkin ditambahkan, tidak ada yang diganti namanya.
+
+## Rilis
+
+Setiap gelombang data adalah rilis dengan tag `build-YYYYMMDD`, dengan setiap `.prop` dilampirkan secara individual plus `index.json`. Gunakan rilis untuk snapshot yang tersemat, atau `raw` repo untuk yang selalu terbaru.
+
+## Sumber kebenaran
+
+Semuanya diekstrak dari image factory dan OTA resmi Google ([Google Android Images](https://developers.google.com/android/images), [halaman Beta OTA](https://developer.android.com/about/versions/17/download-ota)). Tidak ada yang ditulis tangan; lihat [FILE-STRUCTURE](id-FILE-STRUCTURE) untuk cara penataannya dan [AI-AGENTS](id-AI-AGENTS) untuk kontrak konsumsinya.
+
+<!-- doc-footer -->
+
+---
+
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VictorGabriel7Dev. Koreksi dan perbaikan dipersilakan, lihat [CONTRIBUTING.md](id-CONTRIBUTING)._

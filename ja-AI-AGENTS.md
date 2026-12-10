@@ -1,0 +1,88 @@
+**Languages:** [English](AI-AGENTS) | [العربية](ar-AI-AGENTS) | [Čeština](cs-AI-AGENTS) | [Deutsch](de-AI-AGENTS) | [Español](es-AI-AGENTS) | [فارسی](fa-AI-AGENTS) | [Français](fr-AI-AGENTS) | [हिन्दी](hi-AI-AGENTS) | [Bahasa Indonesia](id-AI-AGENTS) | [Italiano](it-AI-AGENTS) | 日本語 | [한국어](ko-AI-AGENTS) | [Nederlands](nl-AI-AGENTS) | [Polski](pl-AI-AGENTS) | [Português](pt-AI-AGENTS) | [Русский](ru-AI-AGENTS) | [Svenska](sv-AI-AGENTS) | [ไทย](th-AI-AGENTS) | [Türkçe](tr-AI-AGENTS) | [Українська](uk-AI-AGENTS) | [Tiếng Việt](vi-AI-AGENTS) | [中文](zh-AI-AGENTS)
+
+---
+
+<!--
+  ======================================================================
+   PIXEL PROP BUILDER  ::  browsable, auto-updated archive of real Pixel build.prop data
+   Straight from Google's official factory and OTA images - full, all partitions, with vbmeta.digest.
+
+   Copyright (C) 2026  VictorGabriel7Dev
+   SPDX-License-Identifier: GPL-3.0-or-later
+
+   Free software under the GNU GPL v3 or later. Copyleft: distribute a modified
+   version and you MUST offer its source under the same terms.
+
+   Site      : https://victorgabriel.dev
+   Source    : https://github.com/VictorGabriel7Dev/build.prop
+   GitHub    : @VictorGabriel7Dev https://github.com/VictorGabriel7Dev
+   Telegram  : @VictorGabriel_Dev https://t.me/VictorGabriel_Dev
+   Discord   : @VictorGabriel.dev https://discord.com/users/1481407654458036265
+   LinkedIn  : in/victorgabriel-dev https://www.linkedin.com/in/victorgabriel-dev
+   Instagram : @VictorGabriel_Dev https://www.instagram.com/VictorGabriel_Dev
+   WhatsApp  : @VictorGabriel_Dev https://wa.me/@VictorGabriel_Dev
+   E-mail    : contato@victorgabriel.dev
+  ======================================================================
+-->
+
+> **Languages:** [English](ja-AI-AGENTS) · [العربية](ja-AI-AGENTS) · [Čeština](ja-AI-AGENTS) · [Deutsch](ja-AI-AGENTS) · [Español](ja-AI-AGENTS) · [فارسی](ja-AI-AGENTS) · [Français](ja-AI-AGENTS) · [हिन्दी](ja-AI-AGENTS) · [Bahasa Indonesia](ja-AI-AGENTS) · [Italiano](ja-AI-AGENTS) · 日本語 · [한국어](ja-AI-AGENTS) · [Nederlands](ja-AI-AGENTS) · [Polski](ja-AI-AGENTS) · [Português](ja-AI-AGENTS) · [Русский](ja-AI-AGENTS) · [Svenska](ja-AI-AGENTS) · [ไทย](ja-AI-AGENTS) · [Türkçe](ja-AI-AGENTS) · [Українська](ja-AI-AGENTS) · [Tiếng Việt](ja-AI-AGENTS) · [中文](ja-AI-AGENTS)
+
+---
+
+# AI エージェント
+
+このコーパスは、人が読むためだけでなく、プログラムやエージェントが利用することを前提に構築されています。このページはそのデータコントラクトです。
+
+## 得られるもの
+
+- **`index.json`**（リポジトリのルート）：すべてのデバイスを、その各チャンネルと各チャンネルの最新ビルドに対応づける機械可読のマニフェストで、主要なフィンガープリントフィールドを含みます。これがエントリポイントであり、最初に読むべきものです。
+- **`<codename>/<codename>[_<channel>]_<incremental>.prop`**：ある正確なデバイスとビルドの、完全でマージ済みの `build.prop`。プレーンな `key=value` 行で、1 プロパティにつき 1 行です。
+- **`build-YYYYMMDD` でタグ付けされた日付入りリリース**：各 `.prop` が個別に添付され、`index.json` も付きます。各更新のたびに通知を受け取るには、リリースをウォッチしてください。
+
+## `index.json` の構造
+
+デバイスのコードネームをキーとする JSON オブジェクトです。各デバイスは、チャンネル（`stable`/`beta`/`canary`）を、その最新ビルドのメタデータに対応づけます：
+
+```json
+{
+  "devices": ["akita", "husky", "..."],
+  "akita": {
+    "stable": {
+      "model": "Pixel 8a",
+      "soc": "...",
+      "first_api_level": "34",
+      "security_patch": "2026-11-05",
+      "android": "16",
+      "build": "BP31.250610.004",
+      "incremental": "16938170",
+      "vbmeta_digest": "<sha256 hex>",
+      "file": "akita/akita_16938170.prop"
+    }
+  }
+}
+```
+
+フィールド名は安定しています。時間とともに新しいフィールドが追加される可能性はありますが、既存のものはリネームされません。`.prop` を特定するには常に `file` フィールドをキーに使い、パスを手作業で組み立てないでください。
+
+## `.prop` の構造
+
+各 `.prop` は、そのビルドの**完全な**プロパティセットで、**すべてのパーティション**（system、system_ext、product、vendor、odm、および `_dlkm` イメージ）を横断してマージされ、verified-boot ハッシュ `ro.boot.vbmeta.digest` を含みます。プレーンなプロパティファイルであり、`key=value` を 1 行ずつ、コメントは `#` で始まります。標準的な Android の `build.prop` としてパースしてください。
+
+## 利用方法
+
+1. `index.json` を取得します（リポジトリの raw、または最新リリースのアセットから）。
+2. 必要なデバイスとチャンネルを選び、その `file` を読みます。
+3. その `.prop` を取得します（リポジトリの raw、または対応するリリースアセットから）。
+4. `key=value` 行をパースし、コメント行は無視します。
+
+ピン留めされた特定時点のスナップショットが欲しい場合はリリースアセットを、常に最新が欲しい場合はリポジトリの `raw` を使ってください。
+
+## エージェントとしての貢献
+
+エージェントや自動化による貢献も歓迎しており、人間と同じレビュー基準で扱われます。`.prop` や `index.json` を手作業で編集しないでください（これらは再生成されます）。代わりにツールチェーンの変更を提案してください。[CONTRIBUTING](ja-CONTRIBUTING) を参照してください。
+
+<!-- doc-footer -->
+
+---
+
+> _このドキュメントは Claude (Anthropic) で生成され、VictorGabriel7Dev によって保守されています。修正や改善を歓迎します。[CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。_

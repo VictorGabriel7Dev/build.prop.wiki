@@ -1,0 +1,78 @@
+**Languages:** [English](DATA-FORMAT) | العربية | [Čeština](cs-DATA-FORMAT) | [Deutsch](de-DATA-FORMAT) | [Español](es-DATA-FORMAT) | [فارسی](fa-DATA-FORMAT) | [Français](fr-DATA-FORMAT) | [हिन्दी](hi-DATA-FORMAT) | [Bahasa Indonesia](id-DATA-FORMAT) | [Italiano](it-DATA-FORMAT) | [日本語](ja-DATA-FORMAT) | [한국어](ko-DATA-FORMAT) | [Nederlands](nl-DATA-FORMAT) | [Polski](pl-DATA-FORMAT) | [Português](pt-DATA-FORMAT) | [Русский](ru-DATA-FORMAT) | [Svenska](sv-DATA-FORMAT) | [ไทย](th-DATA-FORMAT) | [Türkçe](tr-DATA-FORMAT) | [Українська](uk-DATA-FORMAT) | [Tiếng Việt](vi-DATA-FORMAT) | [中文](zh-DATA-FORMAT)
+
+---
+
+<!--
+  ======================================================================
+   PIXEL PROP BUILDER  ::  browsable, auto-updated archive of real Pixel build.prop data
+   Straight from Google's official factory and OTA images - full, all partitions, with vbmeta.digest.
+
+   Copyright (C) 2026  VictorGabriel7Dev
+   SPDX-License-Identifier: GPL-3.0-or-later
+
+   Free software under the GNU GPL v3 or later. Copyleft: distribute a modified
+   version and you MUST offer its source under the same terms.
+
+   Site      : https://victorgabriel.dev
+   Source    : https://github.com/VictorGabriel7Dev/build.prop
+   GitHub    : @VictorGabriel7Dev https://github.com/VictorGabriel7Dev
+   Telegram  : @VictorGabriel_Dev https://t.me/VictorGabriel_Dev
+   Discord   : @VictorGabriel.dev https://discord.com/users/1481407654458036265
+   LinkedIn  : in/victorgabriel-dev https://www.linkedin.com/in/victorgabriel-dev
+   Instagram : @VictorGabriel_Dev https://www.instagram.com/VictorGabriel_Dev
+   WhatsApp  : @VictorGabriel_Dev https://wa.me/@VictorGabriel_Dev
+   E-mail    : contato@victorgabriel.dev
+  ======================================================================
+-->
+
+> **Languages:** [English](ar-DATA-FORMAT) · العربية · [Čeština](ar-DATA-FORMAT) · [Deutsch](ar-DATA-FORMAT) · [Español](ar-DATA-FORMAT) · [فارسی](ar-DATA-FORMAT) · [Français](ar-DATA-FORMAT) · [हिन्दी](ar-DATA-FORMAT) · [Bahasa Indonesia](ar-DATA-FORMAT) · [Italiano](ar-DATA-FORMAT) · [日本語](ar-DATA-FORMAT) · [한국어](ar-DATA-FORMAT) · [Nederlands](ar-DATA-FORMAT) · [Polski](ar-DATA-FORMAT) · [Português](ar-DATA-FORMAT) · [Русский](ar-DATA-FORMAT) · [Svenska](ar-DATA-FORMAT) · [ไทย](ar-DATA-FORMAT) · [Türkçe](ar-DATA-FORMAT) · [Українська](ar-DATA-FORMAT) · [Tiếng Việt](ar-DATA-FORMAT) · [中文](ar-DATA-FORMAT)
+
+---
+
+# تنسيق البيانات
+
+ماذا يعني كل جزء من المجموعة.
+
+## ملفات `.prop`
+
+كل ملف `<codename>/<codename>[_<channel>]_<incremental>.prop` هو `build.prop` **الكامل** لجهاز وإصدار واحد بالتحديد، بتنسيق خصائص Android القياسي:
+
+- `key=value`، خاصية واحدة لكل سطر.
+- الأسطر التي تبدأ بـ `#` هي تعليقات (شريط الترويسة فقط).
+- الخصائص **مدموجة عبر كل الأقسام**: system وsystem_ext وproduct وvendor وodm وصور `_dlkm`. الجهاز الحقيقي يُركِّب `build.prop` من كل هذه؛ وتُعيد المجموعة إنتاج هذا العرض المُركَّب.
+- تُضمَّن قيمة تجزئة verified boot بوصفها **`ro.boot.vbmeta.digest`** (قيمة SHA-256 بالنظام الست عشري بأحرف صغيرة لـ `vbmeta` الخاص بالجهاز)، جنباً إلى جنب مع الخصائص.
+- العدد عادةً نحو 300-390 خاصية لكل إصدار.
+
+تُرمَّز القناة في اسم الملف: لا لاحقة = stable، و`_beta_` = beta، و`_canary_` = canary. والـ `<incremental>` هو رقم الـ incremental للبناء من Google.
+
+## `index.json`
+
+بيان قابل للقراءة آلياً في جذر المستودع. الحقل الأعلى `devices` هو القائمة المرتَّبة للأسماء الرمزية؛ وكل اسم رمزي يربط القناة ببيانات أحدث build الوصفية:
+
+| الحقل | المعنى |
+|---|---|
+| `model` | الاسم التسويقي (مثل `Pixel 8a`). |
+| `soc` | نظام على شريحة (System-on-chip). |
+| `first_api_level` | `ro.product.first_api_level` (مستوى الـ API الذي أُطلِق به الجهاز). |
+| `security_patch` | `ro.build.version.security_patch`. |
+| `android` | إصدار Android. |
+| `build` | مُعرِّف الـ build (مثل `BP31.250610.004`). |
+| `incremental` | رقم الـ incremental للبناء. |
+| `vbmeta_digest` | قيمة `ro.boot.vbmeta.digest` لهذا الإصدار. |
+| `file` | المسار النسبي لملف `.prop` داخل المستودع. استخدمه لتحديد موقع الملف. |
+
+أسماء الحقول الموجودة ثابتة؛ قد تُضاف حقول جديدة، ولا يُعاد تسمية أي منها.
+
+## الإصدارات
+
+كل موجة بيانات هي release موسوم بـ `build-YYYYMMDD`، مع كل ملف `.prop` مُرفَق على حِدة بالإضافة إلى `index.json`. استخدم release للحصول على لقطة مثبَّتة، أو مسار `raw` في المستودع للحصول على الأحدث دائماً.
+
+## مصدر الحقيقة
+
+كل شيء مُستخرَج من صور factory وOTA الرسمية من Google ([Google Android Images](https://developers.google.com/android/images) و[صفحات Beta OTA](https://developer.android.com/about/versions/17/download-ota)). لا شيء مكتوب يدوياً؛ راجع [FILE-STRUCTURE](ar-FILE-STRUCTURE) لمعرفة كيفية تنظيمه و[AI-AGENTS](ar-AI-AGENTS) لمعرفة عقد الاستهلاك.
+
+<!-- doc-footer -->
+
+---
+
+> _تم إنشاء هذا التوثيق باستخدام Claude (Anthropic) ويتولى صيانته VictorGabriel7Dev. التصحيحات والتحسينات مرحّب بها؛ راجع [CONTRIBUTING.md](ar-CONTRIBUTING)._

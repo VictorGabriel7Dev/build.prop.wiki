@@ -1,0 +1,78 @@
+**Languages:** [English](DATA-FORMAT) | [العربية](ar-DATA-FORMAT) | [Čeština](cs-DATA-FORMAT) | [Deutsch](de-DATA-FORMAT) | [Español](es-DATA-FORMAT) | [فارسی](fa-DATA-FORMAT) | [Français](fr-DATA-FORMAT) | [हिन्दी](hi-DATA-FORMAT) | [Bahasa Indonesia](id-DATA-FORMAT) | Italiano | [日本語](ja-DATA-FORMAT) | [한국어](ko-DATA-FORMAT) | [Nederlands](nl-DATA-FORMAT) | [Polski](pl-DATA-FORMAT) | [Português](pt-DATA-FORMAT) | [Русский](ru-DATA-FORMAT) | [Svenska](sv-DATA-FORMAT) | [ไทย](th-DATA-FORMAT) | [Türkçe](tr-DATA-FORMAT) | [Українська](uk-DATA-FORMAT) | [Tiếng Việt](vi-DATA-FORMAT) | [中文](zh-DATA-FORMAT)
+
+---
+
+<!--
+  ======================================================================
+   PIXEL PROP BUILDER  ::  browsable, auto-updated archive of real Pixel build.prop data
+   Straight from Google's official factory and OTA images - full, all partitions, with vbmeta.digest.
+
+   Copyright (C) 2026  VictorGabriel7Dev
+   SPDX-License-Identifier: GPL-3.0-or-later
+
+   Free software under the GNU GPL v3 or later. Copyleft: distribute a modified
+   version and you MUST offer its source under the same terms.
+
+   Site      : https://victorgabriel.dev
+   Source    : https://github.com/VictorGabriel7Dev/build.prop
+   GitHub    : @VictorGabriel7Dev https://github.com/VictorGabriel7Dev
+   Telegram  : @VictorGabriel_Dev https://t.me/VictorGabriel_Dev
+   Discord   : @VictorGabriel.dev https://discord.com/users/1481407654458036265
+   LinkedIn  : in/victorgabriel-dev https://www.linkedin.com/in/victorgabriel-dev
+   Instagram : @VictorGabriel_Dev https://www.instagram.com/VictorGabriel_Dev
+   WhatsApp  : @VictorGabriel_Dev https://wa.me/@VictorGabriel_Dev
+   E-mail    : contato@victorgabriel.dev
+  ======================================================================
+-->
+
+> **Languages:** [English](it-DATA-FORMAT) · [العربية](it-DATA-FORMAT) · [Čeština](it-DATA-FORMAT) · [Deutsch](it-DATA-FORMAT) · [Español](it-DATA-FORMAT) · [فارسی](it-DATA-FORMAT) · [Français](it-DATA-FORMAT) · [हिन्दी](it-DATA-FORMAT) · [Bahasa Indonesia](it-DATA-FORMAT) · Italiano · [日本語](it-DATA-FORMAT) · [한국어](it-DATA-FORMAT) · [Nederlands](it-DATA-FORMAT) · [Polski](it-DATA-FORMAT) · [Português](it-DATA-FORMAT) · [Русский](it-DATA-FORMAT) · [Svenska](it-DATA-FORMAT) · [ไทย](it-DATA-FORMAT) · [Türkçe](it-DATA-FORMAT) · [Українська](it-DATA-FORMAT) · [Tiếng Việt](it-DATA-FORMAT) · [中文](it-DATA-FORMAT)
+
+---
+
+# Formato dei dati
+
+Cosa significa ogni parte del corpus.
+
+## I file `.prop`
+
+Ogni `<codename>/<codename>[_<channel>]_<incremental>.prop` è il `build.prop` **completo** per un dispositivo e build esatti, nel formato standard delle proprietà di Android:
+
+- `key=value`, una proprietà per riga.
+- Le righe che iniziano con `#` sono commenti (solo il banner di intestazione).
+- Le proprietà sono **unite da tutte le partizioni**: system, system_ext, product, vendor, odm e le immagini `_dlkm`. Un dispositivo reale compone `build.prop` a partire da tutte queste; il corpus riproduce quella vista composta.
+- L'hash del verified boot è incluso come **`ro.boot.vbmeta.digest`** (SHA-256 esadecimale minuscolo del `vbmeta` del dispositivo), accanto alle proprietà.
+- Il conteggio è tipicamente di ~300-390 proprietà per build.
+
+Il canale è codificato nel nome del file: nessun infisso = stable, `_beta_` = beta, `_canary_` = canary. L'`<incremental>` è il numero incrementale di build di Google.
+
+## `index.json`
+
+Un manifest leggibile dalla macchina nella radice del repository. Il `devices` di primo livello è l'elenco ordinato dei codename; ogni codename mappa il canale ai metadati del build più recente:
+
+| Campo | Significato |
+|---|---|
+| `model` | Nome commerciale (es. `Pixel 8a`). |
+| `soc` | System-on-chip. |
+| `first_api_level` | `ro.product.first_api_level` (l'API con cui il dispositivo è stato lanciato). |
+| `security_patch` | `ro.build.version.security_patch`. |
+| `android` | Versione di Android. |
+| `build` | Build ID (es. `BP31.250610.004`). |
+| `incremental` | Numero incrementale di build. |
+| `vbmeta_digest` | Il `ro.boot.vbmeta.digest` per questo build. |
+| `file` | Percorso relativo al repo del `.prop`. Usalo per individuare il file. |
+
+I nomi dei campi esistenti sono stabili; nuovi campi possono essere aggiunti, nessuno viene rinominato.
+
+## Release
+
+Ogni ondata di dati è una release con il tag `build-YYYYMMDD`, con ogni `.prop` allegato individualmente più `index.json`. Usa una release per uno snapshot fissato, o il `raw` del repo per avere sempre l'ultima versione.
+
+## Fonte di verità
+
+Tutto è estratto dalle immagini ufficiali di fabbrica e OTA di Google ([Google Android Images](https://developers.google.com/android/images), [pagine OTA Beta](https://developer.android.com/about/versions/17/download-ota)). Nulla è scritto a mano; vedi [FILE-STRUCTURE](it-FILE-STRUCTURE) per come è organizzato e [AI-AGENTS](it-AI-AGENTS) per il contratto di consumo.
+
+<!-- doc-footer -->
+
+---
+
+> _Questa documentazione è stata generata con Claude (Anthropic) ed è gestita da VictorGabriel7Dev. Correzioni e miglioramenti sono benvenuti, vedi [CONTRIBUTING.md](it-CONTRIBUTING)._
