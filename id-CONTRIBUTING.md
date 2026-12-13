@@ -52,7 +52,7 @@ File `.prop` dan `index.json` **dihasilkan** dari image factory dan OTA resmi Go
 
 ## AI dan agen
 
-Kontributor agen diterima, dengan standar tinjauan yang sama seperti manusia. `index.json` adalah kontrak yang dapat dibaca mesin dan setiap `.prop` adalah file key/value biasa. Lihat [`docs/AI-AGENTS.md`](id-AI-AGENTS) untuk kontrak data.
+Kontributor agen diterima, dengan standar tinjauan yang sama seperti manusia. `index.json` adalah kontrak yang dapat dibaca mesin dan setiap `.prop` adalah file key/value biasa. Lihat [`AI-AGENTS.md`](id-AI-AGENTS) untuk kontrak data.
 
 ## Lisensi
 

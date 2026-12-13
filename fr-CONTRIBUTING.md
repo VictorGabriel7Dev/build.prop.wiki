@@ -52,7 +52,7 @@ Les fichiers `.prop` et `index.json` sont **générés** à partir des images of
 
 ## IA et agents
 
-Les contributeurs agents sont les bienvenus, soumis au même niveau d'exigence de revue que les humains. `index.json` est un contrat lisible par machine et chaque `.prop` est un simple fichier clé/valeur. Voir [`docs/AI-AGENTS.md`](fr-AI-AGENTS) pour le contrat de données.
+Les contributeurs agents sont les bienvenus, soumis au même niveau d'exigence de revue que les humains. `index.json` est un contrat lisible par machine et chaque `.prop` est un simple fichier clé/valeur. Voir [`AI-AGENTS.md`](fr-AI-AGENTS) pour le contrat de données.
 
 ## Licence
 

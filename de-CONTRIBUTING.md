@@ -52,7 +52,7 @@ Die `.prop`-Dateien und `index.json` werden aus Googles offiziellen Factory- und
 
 ## KI und Agenten
 
-Beitragende aus Agenten sind willkommen, gemessen an derselben Review-Latte wie Menschen. `index.json` ist ein maschinenlesbarer Vertrag und jede `.prop` ist eine einfache Schlüssel/Wert-Datei. Siehe [`docs/AI-AGENTS.md`](de-AI-AGENTS) für den Datenvertrag.
+Beitragende aus Agenten sind willkommen, gemessen an derselben Review-Latte wie Menschen. `index.json` ist ein maschinenlesbarer Vertrag und jede `.prop` ist eine einfache Schlüssel/Wert-Datei. Siehe [`AI-AGENTS.md`](de-AI-AGENTS) für den Datenvertrag.
 
 ## Lizenz
 

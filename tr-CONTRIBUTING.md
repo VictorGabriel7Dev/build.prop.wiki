@@ -52,7 +52,7 @@
 
 ## Yapay zeka ve ajanlar
 
-Ajan katkıcıları, insanlarla aynı inceleme ölçütüne tabi tutularak memnuniyetle karşılanır. `index.json` makine tarafından okunabilir bir sözleşmedir ve her `.prop` düz bir anahtar/değer dosyasıdır. Veri sözleşmesi için [`docs/AI-AGENTS.md`](tr-AI-AGENTS) dosyasına bakın.
+Ajan katkıcıları, insanlarla aynı inceleme ölçütüne tabi tutularak memnuniyetle karşılanır. `index.json` makine tarafından okunabilir bir sözleşmedir ve her `.prop` düz bir anahtar/değer dosyasıdır. Veri sözleşmesi için [`AI-AGENTS.md`](tr-AI-AGENTS) dosyasına bakın.
 
 ## Lisans
 

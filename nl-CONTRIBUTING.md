@@ -52,7 +52,7 @@ De `.prop`-bestanden en `index.json` worden **gegenereerd** uit Googles officië
 
 ## AI en agents
 
-Bijdragers die agents zijn, zijn welkom en worden aan dezelfde reviewlat gehouden als mensen. `index.json` is een machineleesbaar contract en elke `.prop` is een eenvoudig key/value-bestand. Zie [`docs/AI-AGENTS.md`](nl-AI-AGENTS) voor het datacontract.
+Bijdragers die agents zijn, zijn welkom en worden aan dezelfde reviewlat gehouden als mensen. `index.json` is een machineleesbaar contract en elke `.prop` is een eenvoudig key/value-bestand. Zie [`AI-AGENTS.md`](nl-AI-AGENTS) voor het datacontract.
 
 ## Licentie
 
