@@ -39,7 +39,7 @@
 build.prop/
 ├── <codename>/                 # one directory per Pixel device
 │   └── <codename>[_<channel>]_<incremental>.prop
-├── index.json                  # machine-readable manifest (device -> channel -> latest)
+├── index.json                  # machine-readable manifest (device -> channel -> latest + recent builds)
 ├── README.md + README.<lang>.md # 22 languages
 ├── docs/                       # documentation, mirrored to the Wiki
 │   ├── AI-AGENTS.md  DATA-FORMAT.md  FILE-STRUCTURE.md
@@ -63,7 +63,7 @@ build.prop/
 - `<codename>_beta_<incremental>.prop` - beta
 - `<codename>_canary_<incremental>.prop` - canary
 
-Сохраняется до последних 4 сборок на канал. См. [DATA-FORMAT](ru-DATA-FORMAT) для того, что содержит `.prop`.
+Сохраняются последние сборки каждого канала (архив накапливается). См. [DATA-FORMAT](ru-DATA-FORMAT) для того, что содержит `.prop`.
 
 ## Инструментарий
 

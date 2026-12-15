@@ -39,7 +39,7 @@ Bagaimana korpus dan repositori ditata.
 build.prop/
 ├── <codename>/                 # one directory per Pixel device
 │   └── <codename>[_<channel>]_<incremental>.prop
-├── index.json                  # machine-readable manifest (device -> channel -> latest)
+├── index.json                  # machine-readable manifest (device -> channel -> latest + recent builds)
 ├── README.md + README.<lang>.md # 22 languages
 ├── docs/                       # documentation, mirrored to the Wiki
 │   ├── AI-AGENTS.md  DATA-FORMAT.md  FILE-STRUCTURE.md
@@ -63,7 +63,7 @@ Setiap perangkat memiliki satu direktori yang dinamai menurut codename-nya (mis.
 - `<codename>_beta_<incremental>.prop`, beta
 - `<codename>_canary_<incremental>.prop`, canary
 
-Hingga 4 build terakhir per channel disimpan. Lihat [DATA-FORMAT](id-DATA-FORMAT) untuk isi sebuah `.prop`.
+Build terbaru dari setiap channel disimpan (arsip terus bertambah). Lihat [DATA-FORMAT](id-DATA-FORMAT) untuk isi sebuah `.prop`.
 
 ## Toolchain
 
