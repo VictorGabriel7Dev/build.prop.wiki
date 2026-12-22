@@ -12,7 +12,7 @@
 - [[Dataformat|sv-DATA-FORMAT]]
 - [[Filstruktur|sv-FILE-STRUCTURE]]
 - [[Bidra|sv-CONTRIBUTING]]
-- [[Contributor Covenant - uppförandekod|sv-CODE_OF_CONDUCT]]
+- [[Contributor Covenant-uppförandekod|sv-CODE_OF_CONDUCT]]
 - [[Säkerhetspolicy|sv-SECURITY]]
 
 Alla språk: [[Languages]]
