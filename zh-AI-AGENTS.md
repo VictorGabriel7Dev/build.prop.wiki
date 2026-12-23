@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](zh-AI-AGENTS) · [العربية](zh-AI-AGENTS) · [Čeština](zh-AI-AGENTS) · [Deutsch](zh-AI-AGENTS) · [Español](zh-AI-AGENTS) · [فارسی](zh-AI-AGENTS) · [Français](zh-AI-AGENTS) · [हिन्दी](zh-AI-AGENTS) · [Bahasa Indonesia](zh-AI-AGENTS) · [Italiano](zh-AI-AGENTS) · [日本語](zh-AI-AGENTS) · [한국어](zh-AI-AGENTS) · [Nederlands](zh-AI-AGENTS) · [Polski](zh-AI-AGENTS) · [Português](zh-AI-AGENTS) · [Русский](zh-AI-AGENTS) · [Svenska](zh-AI-AGENTS) · [ไทย](zh-AI-AGENTS) · [Türkçe](zh-AI-AGENTS) · [Українська](zh-AI-AGENTS) · [Tiếng Việt](zh-AI-AGENTS) · 中文
-
----
 
 # AI 智能体
 
@@ -86,7 +83,7 @@
 ## 如何使用
 
 1. 获取 `index.json`（从仓库 raw 获取，或从最新发布资源获取）。
-2. 选择你需要的设备和渠道，读取它的 `file`。
+2. 选择你需要的设备和渠道，读取它的 `latest`（或任意 `builds[].prop`）。
 3. 获取那个 `.prop`（从仓库 raw 获取，或对应的发布资源）。
 4. 解析 `key=value` 行，忽略注释行。
 

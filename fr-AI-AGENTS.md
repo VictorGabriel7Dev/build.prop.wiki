@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fr-AI-AGENTS) · [العربية](fr-AI-AGENTS) · [Čeština](fr-AI-AGENTS) · [Deutsch](fr-AI-AGENTS) · [Español](fr-AI-AGENTS) · [فارسی](fr-AI-AGENTS) · Français · [हिन्दी](fr-AI-AGENTS) · [Bahasa Indonesia](fr-AI-AGENTS) · [Italiano](fr-AI-AGENTS) · [日本語](fr-AI-AGENTS) · [한국어](fr-AI-AGENTS) · [Nederlands](fr-AI-AGENTS) · [Polski](fr-AI-AGENTS) · [Português](fr-AI-AGENTS) · [Русский](fr-AI-AGENTS) · [Svenska](fr-AI-AGENTS) · [ไทย](fr-AI-AGENTS) · [Türkçe](fr-AI-AGENTS) · [Українська](fr-AI-AGENTS) · [Tiếng Việt](fr-AI-AGENTS) · [中文](fr-AI-AGENTS)
-
----
 
 # Agents IA
 
@@ -86,7 +83,7 @@ Chaque `.prop` est l'ensemble **complet** des propriétés de ce build, fusionn�
 ## Comment le consommer
 
 1. Récupérez `index.json` (en raw depuis le dépôt, ou depuis l'asset de la release la plus récente).
-2. Choisissez l'appareil et le canal dont vous avez besoin, lisez son `file`.
+2. Choisissez l'appareil et le canal dont vous avez besoin, lisez son `latest` (ou n'importe quel `builds[].prop`).
 3. Récupérez ce `.prop` (en raw depuis le dépôt, ou l'asset de release correspondant).
 4. Analysez les lignes `key=value`, ignorez les lignes de commentaire.
 

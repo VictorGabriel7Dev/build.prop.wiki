@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-DATA-FORMAT) · [العربية](ko-DATA-FORMAT) · [Čeština](ko-DATA-FORMAT) · [Deutsch](ko-DATA-FORMAT) · [Español](ko-DATA-FORMAT) · [فارسی](ko-DATA-FORMAT) · [Français](ko-DATA-FORMAT) · [हिन्दी](ko-DATA-FORMAT) · [Bahasa Indonesia](ko-DATA-FORMAT) · [Italiano](ko-DATA-FORMAT) · [日本語](ko-DATA-FORMAT) · 한국어 · [Nederlands](ko-DATA-FORMAT) · [Polski](ko-DATA-FORMAT) · [Português](ko-DATA-FORMAT) · [Русский](ko-DATA-FORMAT) · [Svenska](ko-DATA-FORMAT) · [ไทย](ko-DATA-FORMAT) · [Türkçe](ko-DATA-FORMAT) · [Українська](ko-DATA-FORMAT) · [Tiếng Việt](ko-DATA-FORMAT) · [中文](ko-DATA-FORMAT)
-
----
 
 # 데이터 형식
 
@@ -47,7 +44,7 @@
 
 ## `index.json`
 
-저장소 루트에 있는 머신 판독용 매니페스트입니다. 최상위 `devices`는 정렬된 코드네임 목록입니다. 각 코드네임은 하드웨어 메타데이터(`model`, `soc`, `first_api_level`)와 `channels` 맵을 가지며, 각 채널(`release`, `beta`, `canary`)은 자신의 최신 빌드를 설명하고 최근 빌드들을 나열합니다:
+저장소 루트에 있는 머신 판독용 매니페스트입니다. 최상위 필드는 두 개입니다. `generated`는 매니페스트가 빌드된 UTC 타임스탬프(`YYYY-MM-DDTHH:MM:SSZ`)이고, `devices`는 코드네임을 키로 하는 객체입니다(코드네임은 정렬됨). 각 코드네임은 하드웨어 메타데이터(`model`, `soc`, `first_api_level`)와 `channels` 맵을 가지며, 각 채널(`release`, `beta`, `canary`)은 자신의 최신 빌드를 설명하고 최근 빌드들을 나열합니다:
 
 | 필드 | 의미 |
 |---|---|

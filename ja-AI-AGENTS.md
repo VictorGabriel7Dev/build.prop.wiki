@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-AI-AGENTS) · [العربية](ja-AI-AGENTS) · [Čeština](ja-AI-AGENTS) · [Deutsch](ja-AI-AGENTS) · [Español](ja-AI-AGENTS) · [فارسی](ja-AI-AGENTS) · [Français](ja-AI-AGENTS) · [हिन्दी](ja-AI-AGENTS) · [Bahasa Indonesia](ja-AI-AGENTS) · [Italiano](ja-AI-AGENTS) · 日本語 · [한국어](ja-AI-AGENTS) · [Nederlands](ja-AI-AGENTS) · [Polski](ja-AI-AGENTS) · [Português](ja-AI-AGENTS) · [Русский](ja-AI-AGENTS) · [Svenska](ja-AI-AGENTS) · [ไทย](ja-AI-AGENTS) · [Türkçe](ja-AI-AGENTS) · [Українська](ja-AI-AGENTS) · [Tiếng Việt](ja-AI-AGENTS) · [中文](ja-AI-AGENTS)
-
----
 
 # AI エージェント
 
@@ -86,7 +83,7 @@
 ## 利用方法
 
 1. `index.json` を取得します（リポジトリの raw、または最新リリースのアセットから）。
-2. 必要なデバイスとチャンネルを選び、その `file` を読みます。
+2. 必要なデバイスとチャンネルを選び、その `latest`（または任意の `builds[].prop`）を読みます。
 3. その `.prop` を取得します（リポジトリの raw、または対応するリリースアセットから）。
 4. `key=value` 行をパースし、コメント行は無視します。
 

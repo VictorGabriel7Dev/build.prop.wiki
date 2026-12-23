@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pl-AI-AGENTS) · [العربية](pl-AI-AGENTS) · [Čeština](pl-AI-AGENTS) · [Deutsch](pl-AI-AGENTS) · [Español](pl-AI-AGENTS) · [فارسی](pl-AI-AGENTS) · [Français](pl-AI-AGENTS) · [हिन्दी](pl-AI-AGENTS) · [Bahasa Indonesia](pl-AI-AGENTS) · [Italiano](pl-AI-AGENTS) · [日本語](pl-AI-AGENTS) · [한국어](pl-AI-AGENTS) · [Nederlands](pl-AI-AGENTS) · Polski · [Português](pl-AI-AGENTS) · [Русский](pl-AI-AGENTS) · [Svenska](pl-AI-AGENTS) · [ไทย](pl-AI-AGENTS) · [Türkçe](pl-AI-AGENTS) · [Українська](pl-AI-AGENTS) · [Tiếng Việt](pl-AI-AGENTS) · [中文](pl-AI-AGENTS)
-
----
 
 # Agenci AI
 
@@ -86,7 +83,7 @@ Każdy `.prop` to **pełny** zestaw właściwości dla tej kompilacji, scalony z
 ## Jak korzystać
 
 1. Pobierz `index.json` (surowy z repozytorium lub z zasobu najnowszego wydania).
-2. Wybierz potrzebne urządzenie i kanał, odczytaj jego `file`.
+2. Wybierz potrzebne urządzenie i kanał, odczytaj jego `latest` (lub dowolnego `builds[].prop`).
 3. Pobierz ten `.prop` (surowy z repozytorium lub pasujący zasób wydania).
 4. Parsuj wiersze `key=value`, ignoruj wiersze komentarzy.
 

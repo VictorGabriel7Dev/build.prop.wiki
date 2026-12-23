@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](tr-DATA-FORMAT) · [العربية](tr-DATA-FORMAT) · [Čeština](tr-DATA-FORMAT) · [Deutsch](tr-DATA-FORMAT) · [Español](tr-DATA-FORMAT) · [فارسی](tr-DATA-FORMAT) · [Français](tr-DATA-FORMAT) · [हिन्दी](tr-DATA-FORMAT) · [Bahasa Indonesia](tr-DATA-FORMAT) · [Italiano](tr-DATA-FORMAT) · [日本語](tr-DATA-FORMAT) · [한국어](tr-DATA-FORMAT) · [Nederlands](tr-DATA-FORMAT) · [Polski](tr-DATA-FORMAT) · [Português](tr-DATA-FORMAT) · [Русский](tr-DATA-FORMAT) · [Svenska](tr-DATA-FORMAT) · [ไทย](tr-DATA-FORMAT) · Türkçe · [Українська](tr-DATA-FORMAT) · [Tiếng Việt](tr-DATA-FORMAT) · [中文](tr-DATA-FORMAT)
-
----
 
 # Veri biçimi
 
@@ -47,7 +44,7 @@ Kanal dosya adında kodlanmıştır: ek yok = stable, `_beta_` = beta, `_canary_
 
 ## `index.json`
 
-Depo kökünde makine tarafından okunabilir bir manifesto. Üst düzey `devices`, kod adlarının sıralanmış listesidir. Her kod adı donanım meta verilerini (`model`, `soc`, `first_api_level`) ve bir `channels` haritası taşır. Her kanal (`release`, `beta`, `canary`) en yeni derlemesini tanımlar ve son derlemeleri listeler:
+Depo kökünde makine tarafından okunabilir bir manifesto. İki üst düzey alan: `generated`, manifestonun oluşturulduğu UTC zaman damgası (`YYYY-MM-DDTHH:MM:SSZ`) ve `devices`, kod adına göre anahtarlanan bir nesne (kod adları sıralı). Her kod adı donanım meta verilerini (`model`, `soc`, `first_api_level`) ve bir `channels` haritası taşır. Her kanal (`release`, `beta`, `canary`) en yeni derlemesini tanımlar ve son derlemeleri listeler:
 
 | Alan | Anlamı |
 |---|---|

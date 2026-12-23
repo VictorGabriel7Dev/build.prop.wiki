@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](cs-FILE-STRUCTURE) · [العربية](cs-FILE-STRUCTURE) · Čeština · [Deutsch](cs-FILE-STRUCTURE) · [Español](cs-FILE-STRUCTURE) · [فارسی](cs-FILE-STRUCTURE) · [Français](cs-FILE-STRUCTURE) · [हिन्दी](cs-FILE-STRUCTURE) · [Bahasa Indonesia](cs-FILE-STRUCTURE) · [Italiano](cs-FILE-STRUCTURE) · [日本語](cs-FILE-STRUCTURE) · [한국어](cs-FILE-STRUCTURE) · [Nederlands](cs-FILE-STRUCTURE) · [Polski](cs-FILE-STRUCTURE) · [Português](cs-FILE-STRUCTURE) · [Русский](cs-FILE-STRUCTURE) · [Svenska](cs-FILE-STRUCTURE) · [ไทย](cs-FILE-STRUCTURE) · [Türkçe](cs-FILE-STRUCTURE) · [Українська](cs-FILE-STRUCTURE) · [Tiếng Việt](cs-FILE-STRUCTURE) · [中文](cs-FILE-STRUCTURE)
-
----
 
 # Struktura souborů
 
@@ -50,10 +47,10 @@ build.prop/
 ├── download_latest_ota_build.sh
 ├── extract_images.sh
 ├── build_props.sh  collect_prop.sh  util_functions.sh
-├── pixel_fullprop.py  pixel_factory.py  gen_index.py
+├── pixel_fullprop.py  pixel_factory.py  gen_index.py  lpunpack.py
 └── .github/
     ├── workflows/              # build.yml (extract+release), ci.yml, wiki-sync.yml
-    └── scripts/                # gen-doc-nav.py, gen_wiki.sh, wiki.conf
+    └── scripts/                # gen-doc-nav.py, gen_wiki.sh, i18n-accents.sh, wiki.conf
 ```
 
 ## Datové adresáře

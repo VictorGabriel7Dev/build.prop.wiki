@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](th-DATA-FORMAT) · [العربية](th-DATA-FORMAT) · [Čeština](th-DATA-FORMAT) · [Deutsch](th-DATA-FORMAT) · [Español](th-DATA-FORMAT) · [فارسی](th-DATA-FORMAT) · [Français](th-DATA-FORMAT) · [हिन्दी](th-DATA-FORMAT) · [Bahasa Indonesia](th-DATA-FORMAT) · [Italiano](th-DATA-FORMAT) · [日本語](th-DATA-FORMAT) · [한국어](th-DATA-FORMAT) · [Nederlands](th-DATA-FORMAT) · [Polski](th-DATA-FORMAT) · [Português](th-DATA-FORMAT) · [Русский](th-DATA-FORMAT) · [Svenska](th-DATA-FORMAT) · ไทย · [Türkçe](th-DATA-FORMAT) · [Українська](th-DATA-FORMAT) · [Tiếng Việt](th-DATA-FORMAT) · [中文](th-DATA-FORMAT)
-
----
 
 # รูปแบบข้อมูล
 
@@ -47,7 +44,7 @@ Channel ถูกเข้ารหัสไว้ในชื่อไฟล์
 
 ## `index.json`
 
-ไฟล์ manifest ที่เครื่องอ่านได้ที่รากของที่เก็บโค้ด `devices` ระดับบนสุดคือรายการ codename ที่เรียงลำดับแล้ว แต่ละ codename มีเมตาดาตาฮาร์ดแวร์ (`model`, `soc`, `first_api_level`) และ map `channels` แต่ละ channel (`release`, `beta`, `canary`) อธิบาย build ล่าสุดของตนและแสดงรายการ build ล่าสุด:
+ไฟล์ manifest ที่เครื่องอ่านได้ที่รากของที่เก็บโค้ด ฟิลด์ระดับบนสุดมีสองฟิลด์: `generated` คือ UTC timestamp ที่สร้าง manifest ขึ้น (`YYYY-MM-DDTHH:MM:SSZ`) และ `devices` คืออ็อบเจกต์ที่ใช้ codename เป็นคีย์ (codename เรียงลำดับแล้ว) แต่ละ codename มีเมตาดาตาฮาร์ดแวร์ (`model`, `soc`, `first_api_level`) และ map `channels` แต่ละ channel (`release`, `beta`, `canary`) อธิบาย build ล่าสุดของตนและแสดงรายการ build ล่าสุด:
 
 | ฟิลด์ | ความหมาย |
 |---|---|

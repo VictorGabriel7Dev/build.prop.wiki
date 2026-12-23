@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](it-FILE-STRUCTURE) · [العربية](it-FILE-STRUCTURE) · [Čeština](it-FILE-STRUCTURE) · [Deutsch](it-FILE-STRUCTURE) · [Español](it-FILE-STRUCTURE) · [فارسی](it-FILE-STRUCTURE) · [Français](it-FILE-STRUCTURE) · [हिन्दी](it-FILE-STRUCTURE) · [Bahasa Indonesia](it-FILE-STRUCTURE) · Italiano · [日本語](it-FILE-STRUCTURE) · [한국어](it-FILE-STRUCTURE) · [Nederlands](it-FILE-STRUCTURE) · [Polski](it-FILE-STRUCTURE) · [Português](it-FILE-STRUCTURE) · [Русский](it-FILE-STRUCTURE) · [Svenska](it-FILE-STRUCTURE) · [ไทย](it-FILE-STRUCTURE) · [Türkçe](it-FILE-STRUCTURE) · [Українська](it-FILE-STRUCTURE) · [Tiếng Việt](it-FILE-STRUCTURE) · [中文](it-FILE-STRUCTURE)
-
----
 
 # Struttura dei file
 
@@ -50,10 +47,10 @@ build.prop/
 ├── download_latest_ota_build.sh
 ├── extract_images.sh
 ├── build_props.sh  collect_prop.sh  util_functions.sh
-├── pixel_fullprop.py  pixel_factory.py  gen_index.py
+├── pixel_fullprop.py  pixel_factory.py  gen_index.py  lpunpack.py
 └── .github/
     ├── workflows/              # build.yml (extract+release), ci.yml, wiki-sync.yml
-    └── scripts/                # gen-doc-nav.py, gen_wiki.sh, wiki.conf
+    └── scripts/                # gen-doc-nav.py, gen_wiki.sh, i18n-accents.sh, wiki.conf
 ```
 
 ## Le directory dei dati

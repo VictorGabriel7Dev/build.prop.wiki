@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](zh-DATA-FORMAT) · [العربية](zh-DATA-FORMAT) · [Čeština](zh-DATA-FORMAT) · [Deutsch](zh-DATA-FORMAT) · [Español](zh-DATA-FORMAT) · [فارسی](zh-DATA-FORMAT) · [Français](zh-DATA-FORMAT) · [हिन्दी](zh-DATA-FORMAT) · [Bahasa Indonesia](zh-DATA-FORMAT) · [Italiano](zh-DATA-FORMAT) · [日本語](zh-DATA-FORMAT) · [한국어](zh-DATA-FORMAT) · [Nederlands](zh-DATA-FORMAT) · [Polski](zh-DATA-FORMAT) · [Português](zh-DATA-FORMAT) · [Русский](zh-DATA-FORMAT) · [Svenska](zh-DATA-FORMAT) · [ไทย](zh-DATA-FORMAT) · [Türkçe](zh-DATA-FORMAT) · [Українська](zh-DATA-FORMAT) · [Tiếng Việt](zh-DATA-FORMAT) · 中文
-
----
 
 # 数据格式
 
@@ -47,7 +44,7 @@
 
 ## `index.json`
 
-位于仓库根目录的一份机器可读清单。顶层的 `devices` 是排序后的代号列表。每个代号携带硬件元数据（`model`、`soc`、`first_api_level`）以及一个 `channels` 映射。每个渠道（`release`、`beta`、`canary`）描述其最新构建并列出近期的构建：
+位于仓库根目录的一份机器可读清单。两个顶层字段：`generated` 是构建该清单时的 UTC 时间戳（`YYYY-MM-DDTHH:MM:SSZ`），`devices` 是以代号为键的对象（代号已排序）。每个代号携带硬件元数据（`model`、`soc`、`first_api_level`）以及一个 `channels` 映射。每个渠道（`release`、`beta`、`canary`）描述其最新构建并列出近期的构建：
 
 | 字段 | 含义 |
 |---|---|

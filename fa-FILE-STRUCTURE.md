@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-FILE-STRUCTURE) · [العربية](fa-FILE-STRUCTURE) · [Čeština](fa-FILE-STRUCTURE) · [Deutsch](fa-FILE-STRUCTURE) · [Español](fa-FILE-STRUCTURE) · فارسی · [Français](fa-FILE-STRUCTURE) · [हिन्दी](fa-FILE-STRUCTURE) · [Bahasa Indonesia](fa-FILE-STRUCTURE) · [Italiano](fa-FILE-STRUCTURE) · [日本語](fa-FILE-STRUCTURE) · [한국어](fa-FILE-STRUCTURE) · [Nederlands](fa-FILE-STRUCTURE) · [Polski](fa-FILE-STRUCTURE) · [Português](fa-FILE-STRUCTURE) · [Русский](fa-FILE-STRUCTURE) · [Svenska](fa-FILE-STRUCTURE) · [ไทย](fa-FILE-STRUCTURE) · [Türkçe](fa-FILE-STRUCTURE) · [Українська](fa-FILE-STRUCTURE) · [Tiếng Việt](fa-FILE-STRUCTURE) · [中文](fa-FILE-STRUCTURE)
-
----
 
 # ساختار فایل
 
@@ -50,10 +47,10 @@ build.prop/
 ├── download_latest_ota_build.sh
 ├── extract_images.sh
 ├── build_props.sh  collect_prop.sh  util_functions.sh
-├── pixel_fullprop.py  pixel_factory.py  gen_index.py
+├── pixel_fullprop.py  pixel_factory.py  gen_index.py  lpunpack.py
 └── .github/
     ├── workflows/              # build.yml (extract+release), ci.yml, wiki-sync.yml
-    └── scripts/                # gen-doc-nav.py, gen_wiki.sh, wiki.conf
+    └── scripts/                # gen-doc-nav.py, gen_wiki.sh, i18n-accents.sh, wiki.conf
 ```
 
 ## دایرکتوری‌های داده

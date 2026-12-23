@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](vi-AI-AGENTS) · [العربية](vi-AI-AGENTS) · [Čeština](vi-AI-AGENTS) · [Deutsch](vi-AI-AGENTS) · [Español](vi-AI-AGENTS) · [فارسی](vi-AI-AGENTS) · [Français](vi-AI-AGENTS) · [हिन्दी](vi-AI-AGENTS) · [Bahasa Indonesia](vi-AI-AGENTS) · [Italiano](vi-AI-AGENTS) · [日本語](vi-AI-AGENTS) · [한국어](vi-AI-AGENTS) · [Nederlands](vi-AI-AGENTS) · [Polski](vi-AI-AGENTS) · [Português](vi-AI-AGENTS) · [Русский](vi-AI-AGENTS) · [Svenska](vi-AI-AGENTS) · [ไทย](vi-AI-AGENTS) · [Türkçe](vi-AI-AGENTS) · [Українська](vi-AI-AGENTS) · Tiếng Việt · [中文](vi-AI-AGENTS)
-
----
 
 # Tác nhân AI
 
@@ -86,7 +83,7 @@ Mỗi `.prop` là tập hợp thuộc tính **đầy đủ** cho bản build đ�
 ## Cách tiêu thụ
 
 1. Lấy `index.json` (raw từ kho, hoặc từ tài nguyên release mới nhất).
-2. Chọn thiết bị và kênh bạn cần, đọc `file` của nó.
+2. Chọn thiết bị và kênh bạn cần, đọc `latest` (hoặc bất kỳ `builds[].prop` nào) của nó.
 3. Lấy `.prop` đó (raw từ kho, hoặc tài nguyên release khớp).
 4. Phân tích các dòng `key=value`, bỏ qua các dòng chú thích.
 

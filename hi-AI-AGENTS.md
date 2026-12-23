@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](hi-AI-AGENTS) · [العربية](hi-AI-AGENTS) · [Čeština](hi-AI-AGENTS) · [Deutsch](hi-AI-AGENTS) · [Español](hi-AI-AGENTS) · [فارسی](hi-AI-AGENTS) · [Français](hi-AI-AGENTS) · हिन्दी · [Bahasa Indonesia](hi-AI-AGENTS) · [Italiano](hi-AI-AGENTS) · [日本語](hi-AI-AGENTS) · [한국어](hi-AI-AGENTS) · [Nederlands](hi-AI-AGENTS) · [Polski](hi-AI-AGENTS) · [Português](hi-AI-AGENTS) · [Русский](hi-AI-AGENTS) · [Svenska](hi-AI-AGENTS) · [ไทย](hi-AI-AGENTS) · [Türkçe](hi-AI-AGENTS) · [Українська](hi-AI-AGENTS) · [Tiếng Việt](hi-AI-AGENTS) · [中文](hi-AI-AGENTS)
-
----
 
 # AI एजेंट
 
@@ -86,7 +83,7 @@
 ## कैसे उपभोग करें
 
 1. `index.json` प्राप्त करें (रिपॉज़िटरी से raw, या नवीनतम release एसेट से)।
-2. अपनी ज़रूरत का डिवाइस और channel चुनें, उसका `file` पढ़ें।
+2. अपनी ज़रूरत का डिवाइस और channel चुनें, उसका `latest` (या कोई भी `builds[].prop`) पढ़ें।
 3. उस `.prop` को प्राप्त करें (रिपॉज़िटरी से raw, या मिलती-जुलती release एसेट)।
 4. `key=value` पंक्तियाँ पार्स करें, टिप्पणी पंक्तियों को अनदेखा करें।
 

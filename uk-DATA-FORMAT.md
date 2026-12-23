@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](uk-DATA-FORMAT) · [العربية](uk-DATA-FORMAT) · [Čeština](uk-DATA-FORMAT) · [Deutsch](uk-DATA-FORMAT) · [Español](uk-DATA-FORMAT) · [فارسی](uk-DATA-FORMAT) · [Français](uk-DATA-FORMAT) · [हिन्दी](uk-DATA-FORMAT) · [Bahasa Indonesia](uk-DATA-FORMAT) · [Italiano](uk-DATA-FORMAT) · [日本語](uk-DATA-FORMAT) · [한국어](uk-DATA-FORMAT) · [Nederlands](uk-DATA-FORMAT) · [Polski](uk-DATA-FORMAT) · [Português](uk-DATA-FORMAT) · [Русский](uk-DATA-FORMAT) · [Svenska](uk-DATA-FORMAT) · [ไทย](uk-DATA-FORMAT) · [Türkçe](uk-DATA-FORMAT) · Українська · [Tiếng Việt](uk-DATA-FORMAT) · [中文](uk-DATA-FORMAT)
-
----
 
 # Формат даних
 
@@ -47,7 +44,7 @@
 
 ## `index.json`
 
-Машиночитаний маніфест у корені репозиторію. Верхньорівневий `devices` є відсортованим списком кодових імен. Кожне кодове ім'я несе апаратні метадані (`model`, `soc`, `first_api_level`) і карту `channels`. Кожен канал (`release`, `beta`, `canary`) описує своє найновіше складання та перелічує недавні:
+Машиночитаний маніфест у корені репозиторію. Два поля верхнього рівня: `generated`, позначка часу в UTC, коли було зібрано маніфест (`YYYY-MM-DDTHH:MM:SSZ`), і `devices`, об'єкт із ключем за кодовим іменем (кодові імена відсортовані). Кожне кодове ім'я несе апаратні метадані (`model`, `soc`, `first_api_level`) і карту `channels`. Кожен канал (`release`, `beta`, `canary`) описує своє найновіше складання та перелічує недавні:
 
 | Поле | Значення |
 |---|---|

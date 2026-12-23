@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](uk-AI-AGENTS) · [العربية](uk-AI-AGENTS) · [Čeština](uk-AI-AGENTS) · [Deutsch](uk-AI-AGENTS) · [Español](uk-AI-AGENTS) · [فارسی](uk-AI-AGENTS) · [Français](uk-AI-AGENTS) · [हिन्दी](uk-AI-AGENTS) · [Bahasa Indonesia](uk-AI-AGENTS) · [Italiano](uk-AI-AGENTS) · [日本語](uk-AI-AGENTS) · [한국어](uk-AI-AGENTS) · [Nederlands](uk-AI-AGENTS) · [Polski](uk-AI-AGENTS) · [Português](uk-AI-AGENTS) · [Русский](uk-AI-AGENTS) · [Svenska](uk-AI-AGENTS) · [ไทย](uk-AI-AGENTS) · [Türkçe](uk-AI-AGENTS) · Українська · [Tiếng Việt](uk-AI-AGENTS) · [中文](uk-AI-AGENTS)
-
----
 
 # AI агенти
 
@@ -86,7 +83,7 @@
 ## Як споживати
 
 1. Отримайте `index.json` (raw з репозиторію або з ресурсу останнього релізу).
-2. Виберіть потрібний пристрій і канал, прочитайте його `file`.
+2. Виберіть потрібний пристрій і канал, прочитайте його `latest` (або будь-яке `builds[].prop`).
 3. Отримайте цей `.prop` (raw з репозиторію або відповідний ресурс релізу).
 4. Розберіть рядки `key=value`, ігноруйте рядки коментарів.
 

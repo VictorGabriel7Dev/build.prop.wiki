@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-DATA-FORMAT) · [العربية](ja-DATA-FORMAT) · [Čeština](ja-DATA-FORMAT) · [Deutsch](ja-DATA-FORMAT) · [Español](ja-DATA-FORMAT) · [فارسی](ja-DATA-FORMAT) · [Français](ja-DATA-FORMAT) · [हिन्दी](ja-DATA-FORMAT) · [Bahasa Indonesia](ja-DATA-FORMAT) · [Italiano](ja-DATA-FORMAT) · 日本語 · [한국어](ja-DATA-FORMAT) · [Nederlands](ja-DATA-FORMAT) · [Polski](ja-DATA-FORMAT) · [Português](ja-DATA-FORMAT) · [Русский](ja-DATA-FORMAT) · [Svenska](ja-DATA-FORMAT) · [ไทย](ja-DATA-FORMAT) · [Türkçe](ja-DATA-FORMAT) · [Українська](ja-DATA-FORMAT) · [Tiếng Việt](ja-DATA-FORMAT) · [中文](ja-DATA-FORMAT)
-
----
 
 # データ形式
 
@@ -47,7 +44,7 @@
 
 ## `index.json`
 
-リポジトリのルートにある機械可読のマニフェストです。トップレベルの `devices` はコードネームをソートしたリストです。各コードネームはハードウェアのメタデータ（`model`、`soc`、`first_api_level`）と `channels` マップを保持し、各チャンネル（`release`、`beta`、`canary`）はその最新ビルドを記述し、最近のビルドを列挙します：
+リポジトリのルートにある機械可読のマニフェストです。トップレベルのフィールドは2つです。`generated` はマニフェストがビルドされた UTC タイムスタンプ（`YYYY-MM-DDTHH:MM:SSZ`）で、`devices` はコードネームをキーとするオブジェクトです（コードネームはソート済み）。各コードネームはハードウェアのメタデータ（`model`、`soc`、`first_api_level`）と `channels` マップを保持し、各チャンネル（`release`、`beta`、`canary`）はその最新ビルドを記述し、最近のビルドを列挙します：
 
 | フィールド | 意味 |
 |---|---|

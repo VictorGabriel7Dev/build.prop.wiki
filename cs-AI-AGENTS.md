@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](cs-AI-AGENTS) · [العربية](cs-AI-AGENTS) · Čeština · [Deutsch](cs-AI-AGENTS) · [Español](cs-AI-AGENTS) · [فارسی](cs-AI-AGENTS) · [Français](cs-AI-AGENTS) · [हिन्दी](cs-AI-AGENTS) · [Bahasa Indonesia](cs-AI-AGENTS) · [Italiano](cs-AI-AGENTS) · [日本語](cs-AI-AGENTS) · [한국어](cs-AI-AGENTS) · [Nederlands](cs-AI-AGENTS) · [Polski](cs-AI-AGENTS) · [Português](cs-AI-AGENTS) · [Русский](cs-AI-AGENTS) · [Svenska](cs-AI-AGENTS) · [ไทย](cs-AI-AGENTS) · [Türkçe](cs-AI-AGENTS) · [Українська](cs-AI-AGENTS) · [Tiếng Việt](cs-AI-AGENTS) · [中文](cs-AI-AGENTS)
-
----
 
 # AI agenti
 
@@ -86,7 +83,7 @@ Každý `.prop` je **kompletní** sada vlastností pro dané sestavení, slouče
 ## Jak jej konzumovat
 
 1. Stáhněte `index.json` (raw z repozitáře nebo z přílohy nejnovějšího vydání).
-2. Vyberte zařízení a kanál, který potřebujete, přečtěte jeho `file`.
+2. Vyberte zařízení a kanál, který potřebujete, přečtěte jeho `latest` (nebo libovolné `builds[].prop`).
 3. Stáhněte daný `.prop` (raw z repozitáře nebo odpovídající příloha vydání).
 4. Analyzujte řádky `key=value`, ignorujte řádky s komentáři.
 

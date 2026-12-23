@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** English · [العربية](AI-AGENTS) · [Čeština](AI-AGENTS) · [Deutsch](AI-AGENTS) · [Español](AI-AGENTS) · [فارسی](AI-AGENTS) · [Français](AI-AGENTS) · [हिन्दी](AI-AGENTS) · [Bahasa Indonesia](AI-AGENTS) · [Italiano](AI-AGENTS) · [日本語](AI-AGENTS) · [한국어](AI-AGENTS) · [Nederlands](AI-AGENTS) · [Polski](AI-AGENTS) · [Português](AI-AGENTS) · [Русский](AI-AGENTS) · [Svenska](AI-AGENTS) · [ไทย](AI-AGENTS) · [Türkçe](AI-AGENTS) · [Українська](AI-AGENTS) · [Tiếng Việt](AI-AGENTS) · [中文](AI-AGENTS)
-
----
 
 # AI agents
 
@@ -86,7 +83,7 @@ Each `.prop` is the **full** property set for that build, merged across **every 
 ## How to consume
 
 1. Fetch `index.json` (raw from the repo, or from the latest release asset).
-2. Pick the device and channel you need, read its `file`.
+2. Pick the device and channel you need, read its `latest` (or any `builds[].prop`).
 3. Fetch that `.prop` (raw from the repo, or the matching release asset).
 4. Parse `key=value` lines, ignore comment lines.
 

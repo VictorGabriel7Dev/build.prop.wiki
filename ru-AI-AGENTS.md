@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ru-AI-AGENTS) · [العربية](ru-AI-AGENTS) · [Čeština](ru-AI-AGENTS) · [Deutsch](ru-AI-AGENTS) · [Español](ru-AI-AGENTS) · [فارسی](ru-AI-AGENTS) · [Français](ru-AI-AGENTS) · [हिन्दी](ru-AI-AGENTS) · [Bahasa Indonesia](ru-AI-AGENTS) · [Italiano](ru-AI-AGENTS) · [日本語](ru-AI-AGENTS) · [한국어](ru-AI-AGENTS) · [Nederlands](ru-AI-AGENTS) · [Polski](ru-AI-AGENTS) · [Português](ru-AI-AGENTS) · Русский · [Svenska](ru-AI-AGENTS) · [ไทย](ru-AI-AGENTS) · [Türkçe](ru-AI-AGENTS) · [Українська](ru-AI-AGENTS) · [Tiếng Việt](ru-AI-AGENTS) · [中文](ru-AI-AGENTS)
-
----
 
 # ИИ-агенты
 
@@ -86,7 +83,7 @@
 ## Как потреблять
 
 1. Получите `index.json` (raw из репозитория или из ресурса последнего релиза).
-2. Выберите нужные устройство и канал, прочитайте его `file`.
+2. Выберите нужные устройство и канал, прочитайте его `latest` (или любое `builds[].prop`).
 3. Получите этот `.prop` (raw из репозитория или соответствующий ресурс релиза).
 4. Разберите строки `key=value`, игнорируйте строки комментариев.
 

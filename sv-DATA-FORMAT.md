@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](sv-DATA-FORMAT) · [العربية](sv-DATA-FORMAT) · [Čeština](sv-DATA-FORMAT) · [Deutsch](sv-DATA-FORMAT) · [Español](sv-DATA-FORMAT) · [فارسی](sv-DATA-FORMAT) · [Français](sv-DATA-FORMAT) · [हिन्दी](sv-DATA-FORMAT) · [Bahasa Indonesia](sv-DATA-FORMAT) · [Italiano](sv-DATA-FORMAT) · [日本語](sv-DATA-FORMAT) · [한국어](sv-DATA-FORMAT) · [Nederlands](sv-DATA-FORMAT) · [Polski](sv-DATA-FORMAT) · [Português](sv-DATA-FORMAT) · [Русский](sv-DATA-FORMAT) · Svenska · [ไทย](sv-DATA-FORMAT) · [Türkçe](sv-DATA-FORMAT) · [Українська](sv-DATA-FORMAT) · [Tiếng Việt](sv-DATA-FORMAT) · [中文](sv-DATA-FORMAT)
-
----
 
 # Dataformat
 
@@ -47,7 +44,7 @@ Kanalen är kodad i filnamnet: ingen infix = stable, `_beta_` = beta, `_canary_`
 
 ## `index.json`
 
-Ett maskinläsbart manifest i förvarets rot. `devices` på översta nivån är den sorterade listan över kodnamn. Varje kodnamn bär hårdvarumetadata (`model`, `soc`, `first_api_level`) och en `channels`-karta. Varje kanal (`release`, `beta`, `canary`) beskriver sitt senaste bygge och listar de senaste:
+Ett maskinläsbart manifest i förvarets rot. Två fält på översta nivån: `generated`, UTC-tidsstämpeln då manifestet byggdes (`YYYY-MM-DDTHH:MM:SSZ`), och `devices`, ett objekt med kodnamn som nyckel (kodnamn sorterade). Varje kodnamn bär hårdvarumetadata (`model`, `soc`, `first_api_level`) och en `channels`-karta. Varje kanal (`release`, `beta`, `canary`) beskriver sitt senaste bygge och listar de senaste:
 
 | Fält | Betydelse |
 |---|---|

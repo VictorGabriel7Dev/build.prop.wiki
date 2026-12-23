@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](de-DATA-FORMAT) · [العربية](de-DATA-FORMAT) · [Čeština](de-DATA-FORMAT) · Deutsch · [Español](de-DATA-FORMAT) · [فارسی](de-DATA-FORMAT) · [Français](de-DATA-FORMAT) · [हिन्दी](de-DATA-FORMAT) · [Bahasa Indonesia](de-DATA-FORMAT) · [Italiano](de-DATA-FORMAT) · [日本語](de-DATA-FORMAT) · [한국어](de-DATA-FORMAT) · [Nederlands](de-DATA-FORMAT) · [Polski](de-DATA-FORMAT) · [Português](de-DATA-FORMAT) · [Русский](de-DATA-FORMAT) · [Svenska](de-DATA-FORMAT) · [ไทย](de-DATA-FORMAT) · [Türkçe](de-DATA-FORMAT) · [Українська](de-DATA-FORMAT) · [Tiếng Việt](de-DATA-FORMAT) · [中文](de-DATA-FORMAT)
-
----
 
 # Datenformat
 
@@ -47,7 +44,7 @@ Der Kanal wird im Dateinamen kodiert: kein Infix = stable, `_beta_` = beta, `_ca
 
 ## `index.json`
 
-Ein maschinenlesbares Manifest im Repository-Stammverzeichnis. Das oberste `devices` ist die sortierte Liste der Codenamen. Jeder Codename trägt Hardware-Metadaten (`model`, `soc`, `first_api_level`) und eine `channels`-Zuordnung. Jeder Kanal (`release`, `beta`, `canary`) beschreibt seinen neuesten Build und listet die jüngsten auf:
+Ein maschinenlesbares Manifest im Repository-Stammverzeichnis. Zwei Felder der obersten Ebene: `generated`, der UTC-Zeitstempel, zu dem das Manifest erstellt wurde (`YYYY-MM-DDTHH:MM:SSZ`), und `devices`, ein Objekt mit dem Codenamen als Schlüssel (Codenamen sortiert). Jeder Codename trägt Hardware-Metadaten (`model`, `soc`, `first_api_level`) und eine `channels`-Zuordnung. Jeder Kanal (`release`, `beta`, `canary`) beschreibt seinen neuesten Build und listet die jüngsten auf:
 
 | Feld | Bedeutung |
 |---|---|

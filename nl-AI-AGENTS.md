@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](nl-AI-AGENTS) · [العربية](nl-AI-AGENTS) · [Čeština](nl-AI-AGENTS) · [Deutsch](nl-AI-AGENTS) · [Español](nl-AI-AGENTS) · [فارسی](nl-AI-AGENTS) · [Français](nl-AI-AGENTS) · [हिन्दी](nl-AI-AGENTS) · [Bahasa Indonesia](nl-AI-AGENTS) · [Italiano](nl-AI-AGENTS) · [日本語](nl-AI-AGENTS) · [한국어](nl-AI-AGENTS) · Nederlands · [Polski](nl-AI-AGENTS) · [Português](nl-AI-AGENTS) · [Русский](nl-AI-AGENTS) · [Svenska](nl-AI-AGENTS) · [ไทย](nl-AI-AGENTS) · [Türkçe](nl-AI-AGENTS) · [Українська](nl-AI-AGENTS) · [Tiếng Việt](nl-AI-AGENTS) · [中文](nl-AI-AGENTS)
-
----
 
 # AI agents
 
@@ -86,7 +83,7 @@ Elke `.prop` is de **volledige** set eigenschappen voor die build, samengevoegd 
 ## Hoe te verbruiken
 
 1. Haal `index.json` op (raw uit de repo, of uit het nieuwste release-asset).
-2. Kies het apparaat en kanaal dat je nodig hebt, lees zijn `file`.
+2. Kies het apparaat en kanaal dat je nodig hebt, lees zijn `latest` (of een willekeurige `builds[].prop`).
 3. Haal die `.prop` op (raw uit de repo, of het bijbehorende release-asset).
 4. Parseer `key=value`-regels, negeer commentaarregels.
 

@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pt-AI-AGENTS) · [العربية](pt-AI-AGENTS) · [Čeština](pt-AI-AGENTS) · [Deutsch](pt-AI-AGENTS) · [Español](pt-AI-AGENTS) · [فارسی](pt-AI-AGENTS) · [Français](pt-AI-AGENTS) · [हिन्दी](pt-AI-AGENTS) · [Bahasa Indonesia](pt-AI-AGENTS) · [Italiano](pt-AI-AGENTS) · [日本語](pt-AI-AGENTS) · [한국어](pt-AI-AGENTS) · [Nederlands](pt-AI-AGENTS) · [Polski](pt-AI-AGENTS) · Português · [Русский](pt-AI-AGENTS) · [Svenska](pt-AI-AGENTS) · [ไทย](pt-AI-AGENTS) · [Türkçe](pt-AI-AGENTS) · [Українська](pt-AI-AGENTS) · [Tiếng Việt](pt-AI-AGENTS) · [中文](pt-AI-AGENTS)
-
----
 
 # Agentes de IA
 
@@ -86,7 +83,7 @@ Cada `.prop` é o conjunto **completo** de propriedades daquele build, mesclado 
 ## Como consumir
 
 1. Baixe o `index.json` (raw do repositório ou do asset da release mais recente).
-2. Escolha o aparelho e o canal que você precisa, leia seu `file`.
+2. Escolha o aparelho e o canal que você precisa, leia seu `latest` (ou qualquer `builds[].prop`).
 3. Baixe aquele `.prop` (raw do repositório ou o asset de release correspondente).
 4. Faça o parse das linhas `key=value`, ignore as linhas de comentário.
 

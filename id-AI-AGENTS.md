@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](id-AI-AGENTS) · [العربية](id-AI-AGENTS) · [Čeština](id-AI-AGENTS) · [Deutsch](id-AI-AGENTS) · [Español](id-AI-AGENTS) · [فارسی](id-AI-AGENTS) · [Français](id-AI-AGENTS) · [हिन्दी](id-AI-AGENTS) · Bahasa Indonesia · [Italiano](id-AI-AGENTS) · [日本語](id-AI-AGENTS) · [한국어](id-AI-AGENTS) · [Nederlands](id-AI-AGENTS) · [Polski](id-AI-AGENTS) · [Português](id-AI-AGENTS) · [Русский](id-AI-AGENTS) · [Svenska](id-AI-AGENTS) · [ไทย](id-AI-AGENTS) · [Türkçe](id-AI-AGENTS) · [Українська](id-AI-AGENTS) · [Tiếng Việt](id-AI-AGENTS) · [中文](id-AI-AGENTS)
-
----
 
 # Agen AI
 
@@ -86,7 +83,7 @@ Setiap `.prop` adalah kumpulan properti **lengkap** untuk build tersebut, digabu
 ## Cara mengonsumsi
 
 1. Ambil `index.json` (raw dari repo, atau dari aset rilis terbaru).
-2. Pilih perangkat dan channel yang Anda butuhkan, baca `file`-nya.
+2. Pilih perangkat dan channel yang Anda butuhkan, baca `latest`-nya (atau `builds[].prop` mana pun).
 3. Ambil `.prop` tersebut (raw dari repo, atau aset rilis yang sesuai).
 4. Parse baris `key=value`, abaikan baris komentar.
 

@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ar-DATA-FORMAT) · العربية · [Čeština](ar-DATA-FORMAT) · [Deutsch](ar-DATA-FORMAT) · [Español](ar-DATA-FORMAT) · [فارسی](ar-DATA-FORMAT) · [Français](ar-DATA-FORMAT) · [हिन्दी](ar-DATA-FORMAT) · [Bahasa Indonesia](ar-DATA-FORMAT) · [Italiano](ar-DATA-FORMAT) · [日本語](ar-DATA-FORMAT) · [한국어](ar-DATA-FORMAT) · [Nederlands](ar-DATA-FORMAT) · [Polski](ar-DATA-FORMAT) · [Português](ar-DATA-FORMAT) · [Русский](ar-DATA-FORMAT) · [Svenska](ar-DATA-FORMAT) · [ไทย](ar-DATA-FORMAT) · [Türkçe](ar-DATA-FORMAT) · [Українська](ar-DATA-FORMAT) · [Tiếng Việt](ar-DATA-FORMAT) · [中文](ar-DATA-FORMAT)
-
----
 
 # تنسيق البيانات
 
@@ -47,7 +44,7 @@
 
 ## `index.json`
 
-بيان قابل للقراءة آلياً في جذر المستودع. الحقل الأعلى `devices` هو القائمة المرتَّبة للأسماء الرمزية. وكل اسم رمزي يحمل بياناتٍ وصفية للعتاد (`model` و`soc` و`first_api_level`) وخريطة `channels`. كل قناة (`release` و`beta` و`canary`) تصف أحدث build لديها وتسرد البناءات الأخيرة:
+بيان قابل للقراءة آلياً في جذر المستودع. حقلان في المستوى الأعلى: `generated`، وهو الطابع الزمني بتوقيت UTC الذي بُني فيه البيان (`YYYY-MM-DDTHH:MM:SSZ`)، و`devices`، وهو كائن مفهرس بالاسم الرمزي (الأسماء الرمزية مرتَّبة). وكل اسم رمزي يحمل بياناتٍ وصفية للعتاد (`model` و`soc` و`first_api_level`) وخريطة `channels`. كل قناة (`release` و`beta` و`canary`) تصف أحدث build لديها وتسرد البناءات الأخيرة:
 
 | الحقل | المعنى |
 |---|---|

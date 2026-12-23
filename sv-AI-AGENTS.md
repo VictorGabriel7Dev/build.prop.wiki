@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](sv-AI-AGENTS) · [العربية](sv-AI-AGENTS) · [Čeština](sv-AI-AGENTS) · [Deutsch](sv-AI-AGENTS) · [Español](sv-AI-AGENTS) · [فارسی](sv-AI-AGENTS) · [Français](sv-AI-AGENTS) · [हिन्दी](sv-AI-AGENTS) · [Bahasa Indonesia](sv-AI-AGENTS) · [Italiano](sv-AI-AGENTS) · [日本語](sv-AI-AGENTS) · [한국어](sv-AI-AGENTS) · [Nederlands](sv-AI-AGENTS) · [Polski](sv-AI-AGENTS) · [Português](sv-AI-AGENTS) · [Русский](sv-AI-AGENTS) · Svenska · [ไทย](sv-AI-AGENTS) · [Türkçe](sv-AI-AGENTS) · [Українська](sv-AI-AGENTS) · [Tiếng Việt](sv-AI-AGENTS) · [中文](sv-AI-AGENTS)
-
----
 
 # AI-agenter
 
@@ -86,7 +83,7 @@ Varje `.prop` är den **fullständiga** uppsättningen egenskaper för det bygge
 ## Hur du konsumerar
 
 1. Hämta `index.json` (raw från förvaret, eller från den senaste release-tillgången).
-2. Välj den enhet och kanal du behöver, läs dess `file`.
+2. Välj den enhet och kanal du behöver, läs dess `latest` (eller valfri `builds[].prop`).
 3. Hämta den `.prop` (raw från förvaret, eller den matchande release-tillgången).
 4. Tolka `key=value`-rader, ignorera kommentarsrader.
 

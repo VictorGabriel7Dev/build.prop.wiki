@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-AI-AGENTS) · [العربية](fa-AI-AGENTS) · [Čeština](fa-AI-AGENTS) · [Deutsch](fa-AI-AGENTS) · [Español](fa-AI-AGENTS) · فارسی · [Français](fa-AI-AGENTS) · [हिन्दी](fa-AI-AGENTS) · [Bahasa Indonesia](fa-AI-AGENTS) · [Italiano](fa-AI-AGENTS) · [日本語](fa-AI-AGENTS) · [한국어](fa-AI-AGENTS) · [Nederlands](fa-AI-AGENTS) · [Polski](fa-AI-AGENTS) · [Português](fa-AI-AGENTS) · [Русский](fa-AI-AGENTS) · [Svenska](fa-AI-AGENTS) · [ไทย](fa-AI-AGENTS) · [Türkçe](fa-AI-AGENTS) · [Українська](fa-AI-AGENTS) · [Tiếng Việt](fa-AI-AGENTS) · [中文](fa-AI-AGENTS)
-
----
 
 # عامل‌های هوش مصنوعی
 
@@ -86,7 +83,7 @@
 ## نحوه‌ی مصرف
 
 1. `index.json` را دریافت کنید (به‌صورت raw از مخزن، یا از دارایی آخرین release).
-2. دستگاه و کانال موردنیازتان را انتخاب کنید، فیلد `file` آن را بخوانید.
+2. دستگاه و کانال موردنیازتان را انتخاب کنید، فیلد `latest` (یا هر `builds[].prop`) آن را بخوانید.
 3. آن `.prop` را دریافت کنید (به‌صورت raw از مخزن، یا دارایی release متناظر).
 4. خطوط `key=value` را تجزیه کنید، خطوط کامنت را نادیده بگیرید.
 

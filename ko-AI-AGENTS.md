@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-AI-AGENTS) · [العربية](ko-AI-AGENTS) · [Čeština](ko-AI-AGENTS) · [Deutsch](ko-AI-AGENTS) · [Español](ko-AI-AGENTS) · [فارسی](ko-AI-AGENTS) · [Français](ko-AI-AGENTS) · [हिन्दी](ko-AI-AGENTS) · [Bahasa Indonesia](ko-AI-AGENTS) · [Italiano](ko-AI-AGENTS) · [日本語](ko-AI-AGENTS) · 한국어 · [Nederlands](ko-AI-AGENTS) · [Polski](ko-AI-AGENTS) · [Português](ko-AI-AGENTS) · [Русский](ko-AI-AGENTS) · [Svenska](ko-AI-AGENTS) · [ไทย](ko-AI-AGENTS) · [Türkçe](ko-AI-AGENTS) · [Українська](ko-AI-AGENTS) · [Tiếng Việt](ko-AI-AGENTS) · [中文](ko-AI-AGENTS)
-
----
 
 # AI 에이전트
 
@@ -86,7 +83,7 @@
 ## 소비 방법
 
 1. `index.json`을 가져옵니다(저장소의 raw 또는 최신 릴리스 자산에서).
-2. 필요한 기기와 채널을 고르고, 그 `file`을 읽습니다.
+2. 필요한 기기와 채널을 고르고, 그 `latest`(또는 임의의 `builds[].prop`)를 읽습니다.
 3. 해당 `.prop`을 가져옵니다(저장소의 raw 또는 대응하는 릴리스 자산에서).
 4. `key=value` 줄을 파싱하고 주석 줄은 무시합니다.
 

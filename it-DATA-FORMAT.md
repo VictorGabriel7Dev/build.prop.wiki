@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](it-DATA-FORMAT) · [العربية](it-DATA-FORMAT) · [Čeština](it-DATA-FORMAT) · [Deutsch](it-DATA-FORMAT) · [Español](it-DATA-FORMAT) · [فارسی](it-DATA-FORMAT) · [Français](it-DATA-FORMAT) · [हिन्दी](it-DATA-FORMAT) · [Bahasa Indonesia](it-DATA-FORMAT) · Italiano · [日本語](it-DATA-FORMAT) · [한국어](it-DATA-FORMAT) · [Nederlands](it-DATA-FORMAT) · [Polski](it-DATA-FORMAT) · [Português](it-DATA-FORMAT) · [Русский](it-DATA-FORMAT) · [Svenska](it-DATA-FORMAT) · [ไทย](it-DATA-FORMAT) · [Türkçe](it-DATA-FORMAT) · [Українська](it-DATA-FORMAT) · [Tiếng Việt](it-DATA-FORMAT) · [中文](it-DATA-FORMAT)
-
----
 
 # Formato dei dati
 
@@ -47,7 +44,7 @@ Il canale è codificato nel nome del file: nessun infisso = stable, `_beta_` = b
 
 ## `index.json`
 
-Un manifest leggibile dalla macchina nella radice del repository. Il `devices` di primo livello è l'elenco ordinato dei codename. Ogni codename porta metadati hardware (`model`, `soc`, `first_api_level`) e una mappa `channels`. Ogni canale (`release`, `beta`, `canary`) descrive il suo build più recente ed elenca quelli recenti:
+Un manifest leggibile dalla macchina nella radice del repository. Due campi di primo livello: `generated`, il timestamp UTC in cui è stato costruito il manifest (`YYYY-MM-DDTHH:MM:SSZ`), e `devices`, un oggetto con chiave il codename (codename ordinati). Ogni codename porta metadati hardware (`model`, `soc`, `first_api_level`) e una mappa `channels`. Ogni canale (`release`, `beta`, `canary`) descrive il suo build più recente ed elenca quelli recenti:
 
 | Campo | Significato |
 |---|---|

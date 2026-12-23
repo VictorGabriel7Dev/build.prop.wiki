@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](nl-DATA-FORMAT) · [العربية](nl-DATA-FORMAT) · [Čeština](nl-DATA-FORMAT) · [Deutsch](nl-DATA-FORMAT) · [Español](nl-DATA-FORMAT) · [فارسی](nl-DATA-FORMAT) · [Français](nl-DATA-FORMAT) · [हिन्दी](nl-DATA-FORMAT) · [Bahasa Indonesia](nl-DATA-FORMAT) · [Italiano](nl-DATA-FORMAT) · [日本語](nl-DATA-FORMAT) · [한국어](nl-DATA-FORMAT) · Nederlands · [Polski](nl-DATA-FORMAT) · [Português](nl-DATA-FORMAT) · [Русский](nl-DATA-FORMAT) · [Svenska](nl-DATA-FORMAT) · [ไทย](nl-DATA-FORMAT) · [Türkçe](nl-DATA-FORMAT) · [Українська](nl-DATA-FORMAT) · [Tiếng Việt](nl-DATA-FORMAT) · [中文](nl-DATA-FORMAT)
-
----
 
 # Data format
 
@@ -47,7 +44,7 @@ Het kanaal is in de bestandsnaam gecodeerd: geen infix = stable, `_beta_` = beta
 
 ## `index.json`
 
-Een machineleesbaar manifest in de root van de repository. Het `devices` op het hoogste niveau is de gesorteerde lijst met codenames. Elke codename draagt hardware-metadata (`model`, `soc`, `first_api_level`) en een `channels`-map. Elk kanaal (`release`, `beta`, `canary`) beschrijft zijn nieuwste build en somt de recente op:
+Een machineleesbaar manifest in de root van de repository. Twee velden op het hoogste niveau: `generated`, de UTC-tijdstempel waarop het manifest is gebouwd (`YYYY-MM-DDTHH:MM:SSZ`), en `devices`, een object met de codename als sleutel (codenames gesorteerd). Elke codename draagt hardware-metadata (`model`, `soc`, `first_api_level`) en een `channels`-map. Elk kanaal (`release`, `beta`, `canary`) beschrijft zijn nieuwste build en somt de recente op:
 
 | Veld | Betekenis |
 |---|---|

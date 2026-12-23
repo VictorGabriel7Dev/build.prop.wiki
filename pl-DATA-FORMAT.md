@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pl-DATA-FORMAT) · [العربية](pl-DATA-FORMAT) · [Čeština](pl-DATA-FORMAT) · [Deutsch](pl-DATA-FORMAT) · [Español](pl-DATA-FORMAT) · [فارسی](pl-DATA-FORMAT) · [Français](pl-DATA-FORMAT) · [हिन्दी](pl-DATA-FORMAT) · [Bahasa Indonesia](pl-DATA-FORMAT) · [Italiano](pl-DATA-FORMAT) · [日本語](pl-DATA-FORMAT) · [한국어](pl-DATA-FORMAT) · [Nederlands](pl-DATA-FORMAT) · Polski · [Português](pl-DATA-FORMAT) · [Русский](pl-DATA-FORMAT) · [Svenska](pl-DATA-FORMAT) · [ไทย](pl-DATA-FORMAT) · [Türkçe](pl-DATA-FORMAT) · [Українська](pl-DATA-FORMAT) · [Tiếng Việt](pl-DATA-FORMAT) · [中文](pl-DATA-FORMAT)
-
----
 
 # Format danych
 
@@ -47,7 +44,7 @@ Kanał jest zakodowany w nazwie pliku: brak wrostka = stable, `_beta_` = beta, `
 
 ## `index.json`
 
-Maszynowo czytelny manifest w katalogu głównym repozytorium. Pole najwyższego poziomu `devices` to posortowana lista nazw kodowych. Każda nazwa kodowa niesie metadane sprzętu (`model`, `soc`, `first_api_level`) oraz mapę `channels`. Każdy kanał (`release`, `beta`, `canary`) opisuje swoją najnowszą kompilację i wymienia niedawne:
+Maszynowo czytelny manifest w katalogu głównym repozytorium. Dwa pola najwyższego poziomu: `generated`, znacznik czasu UTC, w którym zbudowano manifest (`YYYY-MM-DDTHH:MM:SSZ`), oraz `devices`, obiekt kluczowany nazwą kodową (nazwy kodowe posortowane). Każda nazwa kodowa niesie metadane sprzętu (`model`, `soc`, `first_api_level`) oraz mapę `channels`. Każdy kanał (`release`, `beta`, `canary`) opisuje swoją najnowszą kompilację i wymienia niedawne:
 
 | Pole | Znaczenie |
 |---|---|

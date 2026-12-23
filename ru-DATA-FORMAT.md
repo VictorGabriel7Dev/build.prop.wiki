@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ru-DATA-FORMAT) · [العربية](ru-DATA-FORMAT) · [Čeština](ru-DATA-FORMAT) · [Deutsch](ru-DATA-FORMAT) · [Español](ru-DATA-FORMAT) · [فارسی](ru-DATA-FORMAT) · [Français](ru-DATA-FORMAT) · [हिन्दी](ru-DATA-FORMAT) · [Bahasa Indonesia](ru-DATA-FORMAT) · [Italiano](ru-DATA-FORMAT) · [日本語](ru-DATA-FORMAT) · [한국어](ru-DATA-FORMAT) · [Nederlands](ru-DATA-FORMAT) · [Polski](ru-DATA-FORMAT) · [Português](ru-DATA-FORMAT) · Русский · [Svenska](ru-DATA-FORMAT) · [ไทย](ru-DATA-FORMAT) · [Türkçe](ru-DATA-FORMAT) · [Українська](ru-DATA-FORMAT) · [Tiếng Việt](ru-DATA-FORMAT) · [中文](ru-DATA-FORMAT)
-
----
 
 # Формат данных
 
@@ -47,7 +44,7 @@
 
 ## `index.json`
 
-Машиночитаемый манифест в корне репозитория. Верхнеуровневый `devices` представляет собой отсортированный список кодовых имён. Каждое кодовое имя несёт аппаратные метаданные (`model`, `soc`, `first_api_level`) и карту `channels`. Каждый канал (`release`, `beta`, `canary`) описывает свою новейшую сборку и перечисляет недавние:
+Машиночитаемый манифест в корне репозитория. Два поля верхнего уровня: `generated`, временная метка в UTC, когда был собран манифест (`YYYY-MM-DDTHH:MM:SSZ`), и `devices`, объект с ключом по кодовому имени (кодовые имена отсортированы). Каждое кодовое имя несёт аппаратные метаданные (`model`, `soc`, `first_api_level`) и карту `channels`. Каждый канал (`release`, `beta`, `canary`) описывает свою новейшую сборку и перечисляет недавние:
 
 | Поле | Значение |
 |---|---|

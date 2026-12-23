@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](tr-AI-AGENTS) · [العربية](tr-AI-AGENTS) · [Čeština](tr-AI-AGENTS) · [Deutsch](tr-AI-AGENTS) · [Español](tr-AI-AGENTS) · [فارسی](tr-AI-AGENTS) · [Français](tr-AI-AGENTS) · [हिन्दी](tr-AI-AGENTS) · [Bahasa Indonesia](tr-AI-AGENTS) · [Italiano](tr-AI-AGENTS) · [日本語](tr-AI-AGENTS) · [한국어](tr-AI-AGENTS) · [Nederlands](tr-AI-AGENTS) · [Polski](tr-AI-AGENTS) · [Português](tr-AI-AGENTS) · [Русский](tr-AI-AGENTS) · [Svenska](tr-AI-AGENTS) · [ไทย](tr-AI-AGENTS) · Türkçe · [Українська](tr-AI-AGENTS) · [Tiếng Việt](tr-AI-AGENTS) · [中文](tr-AI-AGENTS)
-
----
 
 # Yapay zeka ajanları
 
@@ -86,7 +83,7 @@ Her `.prop`, o derleme için **her bölümden** (system, system_ext, product, ve
 ## Nasıl tüketilir
 
 1. `index.json` dosyasını getirin (depodan raw olarak veya en son sürüm varlığından).
-2. İhtiyaç duyduğunuz cihaz ve kanalı seçin, `file` değerini okuyun.
+2. İhtiyaç duyduğunuz cihaz ve kanalı seçin, `latest` (veya herhangi bir `builds[].prop`) değerini okuyun.
 3. O `.prop` dosyasını getirin (depodan raw olarak veya eşleşen sürüm varlığından).
 4. `key=value` satırlarını ayrıştırın, yorum satırlarını yok sayın.
 

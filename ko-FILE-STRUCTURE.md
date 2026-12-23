@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-FILE-STRUCTURE) · [العربية](ko-FILE-STRUCTURE) · [Čeština](ko-FILE-STRUCTURE) · [Deutsch](ko-FILE-STRUCTURE) · [Español](ko-FILE-STRUCTURE) · [فارسی](ko-FILE-STRUCTURE) · [Français](ko-FILE-STRUCTURE) · [हिन्दी](ko-FILE-STRUCTURE) · [Bahasa Indonesia](ko-FILE-STRUCTURE) · [Italiano](ko-FILE-STRUCTURE) · [日本語](ko-FILE-STRUCTURE) · 한국어 · [Nederlands](ko-FILE-STRUCTURE) · [Polski](ko-FILE-STRUCTURE) · [Português](ko-FILE-STRUCTURE) · [Русский](ko-FILE-STRUCTURE) · [Svenska](ko-FILE-STRUCTURE) · [ไทย](ko-FILE-STRUCTURE) · [Türkçe](ko-FILE-STRUCTURE) · [Українська](ko-FILE-STRUCTURE) · [Tiếng Việt](ko-FILE-STRUCTURE) · [中文](ko-FILE-STRUCTURE)
-
----
 
 # 파일 구조
 
@@ -50,10 +47,10 @@ build.prop/
 ├── download_latest_ota_build.sh
 ├── extract_images.sh
 ├── build_props.sh  collect_prop.sh  util_functions.sh
-├── pixel_fullprop.py  pixel_factory.py  gen_index.py
+├── pixel_fullprop.py  pixel_factory.py  gen_index.py  lpunpack.py
 └── .github/
     ├── workflows/              # build.yml (extract+release), ci.yml, wiki-sync.yml
-    └── scripts/                # gen-doc-nav.py, gen_wiki.sh, wiki.conf
+    └── scripts/                # gen-doc-nav.py, gen_wiki.sh, i18n-accents.sh, wiki.conf
 ```
 
 ## 데이터 디렉터리

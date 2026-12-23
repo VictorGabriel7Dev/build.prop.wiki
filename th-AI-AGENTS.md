@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](th-AI-AGENTS) · [العربية](th-AI-AGENTS) · [Čeština](th-AI-AGENTS) · [Deutsch](th-AI-AGENTS) · [Español](th-AI-AGENTS) · [فارسی](th-AI-AGENTS) · [Français](th-AI-AGENTS) · [हिन्दी](th-AI-AGENTS) · [Bahasa Indonesia](th-AI-AGENTS) · [Italiano](th-AI-AGENTS) · [日本語](th-AI-AGENTS) · [한국어](th-AI-AGENTS) · [Nederlands](th-AI-AGENTS) · [Polski](th-AI-AGENTS) · [Português](th-AI-AGENTS) · [Русский](th-AI-AGENTS) · [Svenska](th-AI-AGENTS) · ไทย · [Türkçe](th-AI-AGENTS) · [Українська](th-AI-AGENTS) · [Tiếng Việt](th-AI-AGENTS) · [中文](th-AI-AGENTS)
-
----
 
 # เอเจนต์ AI
 
@@ -86,7 +83,7 @@
 ## วิธีนำไปใช้
 
 1. ดึง `index.json` (แบบ raw จากที่เก็บโค้ด หรือจากแอสเซตของ release ล่าสุด)
-2. เลือกอุปกรณ์และ channel ที่คุณต้องการ อ่านค่า `file` ของมัน
+2. เลือกอุปกรณ์และ channel ที่คุณต้องการ อ่านค่า `latest` (หรือ `builds[].prop` ใด ๆ) ของมัน
 3. ดึง `.prop` นั้น (แบบ raw จากที่เก็บโค้ด หรือแอสเซตของ release ที่ตรงกัน)
 4. แยกวิเคราะห์บรรทัด `key=value` ข้ามบรรทัดความคิดเห็น
 

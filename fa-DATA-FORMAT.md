@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-DATA-FORMAT) · [العربية](fa-DATA-FORMAT) · [Čeština](fa-DATA-FORMAT) · [Deutsch](fa-DATA-FORMAT) · [Español](fa-DATA-FORMAT) · فارسی · [Français](fa-DATA-FORMAT) · [हिन्दी](fa-DATA-FORMAT) · [Bahasa Indonesia](fa-DATA-FORMAT) · [Italiano](fa-DATA-FORMAT) · [日本語](fa-DATA-FORMAT) · [한국어](fa-DATA-FORMAT) · [Nederlands](fa-DATA-FORMAT) · [Polski](fa-DATA-FORMAT) · [Português](fa-DATA-FORMAT) · [Русский](fa-DATA-FORMAT) · [Svenska](fa-DATA-FORMAT) · [ไทย](fa-DATA-FORMAT) · [Türkçe](fa-DATA-FORMAT) · [Українська](fa-DATA-FORMAT) · [Tiếng Việt](fa-DATA-FORMAT) · [中文](fa-DATA-FORMAT)
-
----
 
 # قالب داده
 
@@ -47,7 +44,7 @@
 
 ## `index.json`
 
-یک مانیفست قابل‌خواندن توسط ماشین در ریشه‌ی مخزن. `devices` در سطح بالا فهرست مرتب‌شده‌ی نام‌رمزها است. هر نام‌رمز فرادادهٔ سخت‌افزاری (`model` و `soc` و `first_api_level`) و یک نگاشت `channels` را حمل می‌کند. هر کانال (`release` و `beta` و `canary`) جدیدترین build خود را توصیف می‌کند و buildهای اخیر را فهرست می‌کند:
+یک مانیفست قابل‌خواندن توسط ماشین در ریشه‌ی مخزن. دو فیلد در سطح بالا: `generated`، مُهر زمانی UTC که مانیفست در آن ساخته شده است (`YYYY-MM-DDTHH:MM:SSZ`)، و `devices`، یک شیء که کلید آن نام‌رمز است (نام‌رمزها مرتب‌شده). هر نام‌رمز فرادادهٔ سخت‌افزاری (`model` و `soc` و `first_api_level`) و یک نگاشت `channels` را حمل می‌کند. هر کانال (`release` و `beta` و `canary`) جدیدترین build خود را توصیف می‌کند و buildهای اخیر را فهرست می‌کند:
 
 | فیلد | معنا |
 |---|---|

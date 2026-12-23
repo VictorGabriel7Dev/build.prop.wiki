@@ -25,9 +25,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](de-AI-AGENTS) · [العربية](de-AI-AGENTS) · [Čeština](de-AI-AGENTS) · Deutsch · [Español](de-AI-AGENTS) · [فارسی](de-AI-AGENTS) · [Français](de-AI-AGENTS) · [हिन्दी](de-AI-AGENTS) · [Bahasa Indonesia](de-AI-AGENTS) · [Italiano](de-AI-AGENTS) · [日本語](de-AI-AGENTS) · [한국어](de-AI-AGENTS) · [Nederlands](de-AI-AGENTS) · [Polski](de-AI-AGENTS) · [Português](de-AI-AGENTS) · [Русский](de-AI-AGENTS) · [Svenska](de-AI-AGENTS) · [ไทย](de-AI-AGENTS) · [Türkçe](de-AI-AGENTS) · [Українська](de-AI-AGENTS) · [Tiếng Việt](de-AI-AGENTS) · [中文](de-AI-AGENTS)
-
----
 
 # KI-Agenten
 
@@ -86,7 +83,7 @@ Jede `.prop` ist der **vollständige** Satz von Eigenschaften für diesen Build,
 ## Wie man konsumiert
 
 1. Hole `index.json` (raw aus dem Repo oder aus dem neuesten Release-Asset).
-2. Wähle das Gerät und den Kanal, den du brauchst, lies dessen `file`.
+2. Wähle das Gerät und den Kanal, den du brauchst, lies dessen `latest` (oder ein beliebiges `builds[].prop`).
 3. Hole diese `.prop` (raw aus dem Repo oder das passende Release-Asset).
 4. Parse die `key=value`-Zeilen, ignoriere Kommentarzeilen.
 
